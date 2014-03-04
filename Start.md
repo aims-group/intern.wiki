@@ -1,3 +1,5 @@
+---
+
 ####Basic Accounts
 note: use same email
 
@@ -5,6 +7,8 @@ note: use same email
 2. create a [gravatar] account
   * upload photo
 3. create a [stackoverflow] account
+
+---
 
 ####Mac setup
 1. [macbrew]
@@ -22,6 +26,8 @@ note: use same email
 
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
+---
+
 ####Linux setup
 1. install all the packages
 
@@ -32,14 +38,20 @@ note: use same email
   * http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
   * http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
 
+---
+
 ####GitHub setup
 1. create repo dot
 2. create repo username.github.io
+
+---
 
 ####Reading
 1. [jekyll]
 2. [hyde]
 3. [bootstrap]
+
+---
 
 [github]: https://github.com
 [gravatar]: https://en.gravatar.com/site/login
