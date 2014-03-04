@@ -15,6 +15,8 @@ note: use same email
         brew install bash-completion
         brew install git
         brew install macvim
+        brew install ruby
+        gem install jekyll
 
 2. [janus] (vim)
 
@@ -23,8 +25,12 @@ note: use same email
 ####Linux setup
 1. install all the packages
 
-        yum install git bash-completion vim curl fortune-mod
+        yum install git bash-completion vim curl fortune-mod ruby
         curl -Lo- https://bit.ly/janus-bootstrap | bash
+
+  * https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
+  * http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
+  * http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
 
 ####GitHub setup
 1. create repo dot
