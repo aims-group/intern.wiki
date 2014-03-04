@@ -20,8 +20,26 @@ note: use same email
 
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
+####Linux setup
+1. install all the packages
+
+        yum install git bash-completion vim curl fortune-mod
+        curl -Lo- https://bit.ly/janus-bootstrap | bash
+
+####GitHub setup
+1. create repo dot
+2. create repo username.github.io
+
+####Reading
+1. [jekyll]
+2. [hyde]
+3. [bootstrap]
+
 [github]: https://github.com
 [gravatar]: https://en.gravatar.com/site/login
 [stackoverflow]: http://stackoverflow.com
 [macbrew]: http://brew.sh 
 [janus]: https://github.com/carlhuda/janus
+[jekyll]: http://jekyllrb.com
+[hyde]: http://hyde.github.io
+[bootstrap]: http://getbootstrap.com
