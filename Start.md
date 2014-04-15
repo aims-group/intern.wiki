@@ -50,6 +50,9 @@ note: use same email
 1. [jekyll]
 2. [hyde]
 3. [bootstrap]
+4. [python]
+5. [django]
+
 
 ---
 
@@ -61,3 +64,5 @@ note: use same email
 [jekyll]: http://jekyllrb.com
 [hyde]: http://hyde.github.io
 [bootstrap]: http://getbootstrap.com
+[python]: https://www.python.org
+[django]: https://www.djangoproject.com
