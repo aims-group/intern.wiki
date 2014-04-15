@@ -1,6 +1,10 @@
 ####ultra-issue
 * a site that would make adding issues to Github for all the different projects among all the different organizations easier. 
 
+####website
+* create a personal website with your school, work, military experiences.
+* see my [website](http://mattben.info)
+
 ####clean-up
 * maintaining and editing all existing aims websites (spelling, grammer, todo's...)
 
@@ -9,7 +13,3 @@
 
 ####webengine
 * advance python work, rewrite, reengineer, cleanup
-
-####website
-* create a personal website with your school, work, military experiences.
-* see my [website](http://mattben.info)
