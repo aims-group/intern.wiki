@@ -52,7 +52,7 @@ note: use same email
 3. [bootstrap]
 4. [python]
 5. [django]
-
+6. [git]
 
 ---
 
@@ -66,3 +66,4 @@ note: use same email
 [bootstrap]: http://getbootstrap.com
 [python]: https://www.python.org
 [django]: https://www.djangoproject.com
+[git]: http://git-scm.com
