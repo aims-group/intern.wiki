@@ -10,5 +10,6 @@
 ####webengine
 * advance python work, rewrite, reengineer, cleanup
 
-####askbot
-* uv-cdat, esgf, and aims need askbot sites stood up 
+####website
+* create a personal website with your school, work, military experiences.
+* see my [website](http://mattben.info)
