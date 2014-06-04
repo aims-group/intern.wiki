@@ -11,7 +11,8 @@ note: use same email
 ---
 
 ####Mac setup
-1. [macbrew]
+1. Download and install xcode & command line tools from the LLNL software manager
+2. [macbrew]
         
         ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
         brew doctor
@@ -22,7 +23,7 @@ note: use same email
         brew install ruby
         gem install jekyll
 
-2. [janus] (vim)
+3. [janus] (vim)
 
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
