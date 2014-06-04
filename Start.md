@@ -28,10 +28,18 @@ note: use same email
 
 ---
 
-####Linux setup
+#### VM setup on a Mac
+
+1. download and install [Oracle VM VirtualBox][vm] or ask for a VMWare Key from Tony
+2. download and install [CentOS][cos] or [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
+3. Proceed to next section
+ 
+---
+
+####Linux (CentOS) setup
 1. install all the packages
 
-        yum install git bash-completion vim curl fortune-mod ruby
+        sudo yum install git bash-completion vim curl fortune-mod ruby
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
   * https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
@@ -67,3 +75,6 @@ note: use same email
 [python]: https://www.python.org
 [django]: https://www.djangoproject.com
 [git]: http://git-scm.com
+[vm]: http://download.virtualbox.org/virtualbox/4.3.12/VirtualBox-4.3.12-93733-OSX.dmg
+[cos]: http://centos.mirror.nac.net/6.5/isos/x86_64/CentOS-6.5-x86_64-bin-DVD1.iso
+[ubuntu]: http://releases.ubuntu.com/14.04/ubuntu-14.04-desktop-amd64.iso
