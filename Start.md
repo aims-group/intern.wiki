@@ -62,6 +62,7 @@ note: use same email
 4. [python]
 5. [django]
 6. [git]
+7. [markdown]
 
 ---
 
@@ -79,3 +80,4 @@ note: use same email
 [vm]: http://download.virtualbox.org/virtualbox/4.3.12/VirtualBox-4.3.12-93733-OSX.dmg
 [cos]: http://centos.mirror.nac.net/6.5/isos/x86_64/CentOS-6.5-x86_64-bin-DVD1.iso
 [ubuntu]: http://releases.ubuntu.com/14.04/ubuntu-14.04-desktop-amd64.iso
+[markdown]: http://github.github.com/github-flavored-markdown/
