@@ -49,8 +49,14 @@ note: use same email
         sudo yum install php mysql-server mysql php-mysql svn ant sudo
 
 2. [install ruby][installruby]
+
+        gem install jekyll
+
 3. [install python][installpython]
-4. [install tomcat][installtomcat]
+
+        pip install hyde
+
+4. [install tomcat][installtomcat] **optional**
 
 ---
 
