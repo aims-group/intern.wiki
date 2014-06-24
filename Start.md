@@ -10,6 +10,9 @@ note: use same email
 
 ---
 
+## Don't forget to open your ports!
+
+---
 ####Mac setup
 1. Download and install xcode & command line tools from the LLNL software manager
 2. [macbrew]
