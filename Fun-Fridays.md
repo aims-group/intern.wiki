@@ -2,6 +2,7 @@
 * [Jeff Atwood][jeff]
 * [Scott Hanselman][scott]
 * [Joel Spolsky][joel]
+* [John Cook][john]
 
 ### Blog Post to read
 * [A Pragmatic Quick Reference][quick]
@@ -19,6 +20,7 @@
 [jeff]: http://blog.codinghorror.com
 [scott]: http://www.hanselman.com
 [joel]: http://www.joelonsoftware.com/index.html
+[john]: http://www.johndcook.com/blog/
 [quick]: http://blog.codinghorror.com/a-pragmatic-quick-reference/
 [dark]: http://www.hanselman.com/blog/DarkMatterDevelopersTheUnseen99.aspx
 [wat]: https://www.destroyallsoftware.com/talks/wat
