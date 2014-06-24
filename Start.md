@@ -59,11 +59,12 @@ note: use same email
 
         gem install jekyll
 
-3. [install python][installpython]
+5. [install python][installpython]
 
         pip install hyde
 
-4. [install tomcat][installtomcat] **optional**
+6. [install java][realjava]
+7. [install tomcat][installtomcat] **optional**
 
 ---
 
@@ -104,3 +105,4 @@ note: use same email
 [installpython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
 [installtomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
 [installepel]: http://www.thegeekstuff.com/2012/06/enable-epel-repository/
+[realjava]: http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-7-on-fedora-centos-red-hat-rhel/
