@@ -44,11 +44,18 @@ note: use same email
         sudo yum install git bash-completion vim curl fortune-mod gd gd-devel php-gd
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
-3. [install epel repo][installepel]
+2. [install epel repo][installepel]
 
-        sudo yum install php mysql-server mysql php-mysql svn ant sudo
+        sudo yum install php mysql-server mysql php-mysql svn ant sudo wget
 
-2. [install ruby][installruby]
+3. No really install all the packages
+
+        wget https://raw.githubusercontent.com/mattben/webshooter/master/esgf_preinstaller.py
+        chmod 755 esgf_preinstaller.py
+        python esgf_preinstaller.py
+        sudo yum install *what the script says*
+
+4. [install ruby][installruby]
 
         gem install jekyll
 
