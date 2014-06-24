@@ -39,13 +39,14 @@ note: use same email
 ---
 
 ####Linux (CentOS) setup
-1. [install ruby][installruby]
-2. [install python][installpython]
-3. [install tomcat][installtomcat]
-4. install all the packages
+1. install all the packages
 
-        sudo yum install git bash-completion vim curl fortune-mod ruby
+        sudo yum install git bash-completion vim curl fortune-mod
         curl -Lo- https://bit.ly/janus-bootstrap | bash
+
+2. [install ruby][installruby]
+3. [install python][installpython]
+4. [install tomcat][installtomcat]
 
 ---
 
