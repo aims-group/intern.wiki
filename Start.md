@@ -41,8 +41,12 @@ note: use same email
 ####Linux (CentOS) setup
 1. install all the packages
 
-        sudo yum install git bash-completion vim curl fortune-mod
+        sudo yum install git bash-completion vim curl fortune-mod gd gd-devel php-gd
         curl -Lo- https://bit.ly/janus-bootstrap | bash
+
+3. [install epel repo][installepel]
+
+        sudo yum install php mysql-server mysql php-mysql svn ant sudo
 
 2. [install ruby][installruby]
 3. [install python][installpython]
@@ -86,3 +90,4 @@ note: use same email
 [installruby]: https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
 [installpython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
 [installtomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
+[installepel]: http://www.thegeekstuff.com/2012/06/enable-epel-repository/
