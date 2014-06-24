@@ -33,6 +33,7 @@ note: use same email
 
 1. download and install [Oracle VM VirtualBox][vm] or ask for a VMWare Key from Tony
 2. download and install [CentOS][cos] or [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
+3. Helpful [setup instructions][setup]
 3. Proceed to next section
  
 ---
@@ -43,9 +44,9 @@ note: use same email
         sudo yum install git bash-completion vim curl fortune-mod ruby
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
-  * https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
-  * http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
-  * http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
+  * [how to install ruby][installruby]
+  * [how to install python][installpython]
+  * [how to install tomcat][installtomcat]
 
 ---
 
@@ -81,3 +82,7 @@ note: use same email
 [cos]: http://centos.mirror.nac.net/6.5/isos/x86_64/CentOS-6.5-x86_64-bin-DVD1.iso
 [ubuntu]: http://releases.ubuntu.com/14.04/ubuntu-14.04-desktop-amd64.iso
 [markdown]: http://github.github.com/github-flavored-markdown/
+[setup]: http://extr3metech.wordpress.com/2012/10/25/centos-6-3-installation-in-virtual-box-with-screenshots/
+[setupruby]: https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
+[setuppython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
+[setuptomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
