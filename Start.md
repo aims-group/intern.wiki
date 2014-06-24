@@ -82,6 +82,6 @@ note: use same email
 [ubuntu]: http://releases.ubuntu.com/14.04/ubuntu-14.04-desktop-amd64.iso
 [markdown]: http://github.github.com/github-flavored-markdown/
 [setup]: http://extr3metech.wordpress.com/2012/10/25/centos-6-3-installation-in-virtual-box-with-screenshots/
-[setupruby]: https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
-[setuppython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
-[setuptomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
+[installruby]: https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
+[installpython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
+[installtomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
