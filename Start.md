@@ -44,6 +44,7 @@ note: use same email
         sudo yum install git bash-completion vim curl fortune-mod ruby
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
+
 * [how to install ruby][installruby]
 * [how to install python][installpython]
 * [how to install tomcat][installtomcat]
