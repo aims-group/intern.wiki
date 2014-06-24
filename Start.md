@@ -71,6 +71,14 @@ note: use same email
 ####GitHub setup
 1. create repo dot
 2. create repo username.github.io
+3. create [ssh key][githubssh] and save to github
+4. clone repos
+
+        cd
+        mkdir Projects
+        cd Projects
+        git clone git@github.com:username/username.github.io.git
+        git clone git@github.com:username/dot.git
 
 ---
 
@@ -106,3 +114,4 @@ note: use same email
 [installtomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
 [installepel]: http://www.thegeekstuff.com/2012/06/enable-epel-repository/
 [realjava]: http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-7-on-fedora-centos-red-hat-rhel/
+[githubssh]: https://help.github.com/articles/generating-ssh-keys
