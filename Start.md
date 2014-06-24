@@ -10,7 +10,7 @@ note: use same email
 
 ---
 
-## Don't forget to open your ports!
+### Don't forget to open your ports!
 
 ---
 ####Mac setup
