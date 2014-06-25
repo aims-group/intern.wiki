@@ -9,10 +9,10 @@
 * [Dark Matter Developers][dark]
 
 ### Videos to watch
-* [A lightning talk by Gary Bernhardt from CodeMash 2012][wat]
-* [Episode 1 "Sales Guy vs Web Dude"][twsid]
 * [Social Networking for Developers - Part 1][part1]
 * [Social Networking for Developers - Part 2][part2]
+* [Episode 1 "Sales Guy vs Web Dude"][twsid]
+* [A lightning talk by Gary Bernhardt from CodeMash 2012][wat]
 
 ### Tutorias
 [code.org][code]
