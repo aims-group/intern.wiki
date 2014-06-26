@@ -1,3 +1,54 @@
+###VIM
+#### basic
+vim is hard to get use to, here is a good web site for all commands http://www.tuxfiles.org/linuxhelp/vimcheat.html Just like .bashrc there is a .vimrc
+
+user$ vim .vimdc
+    [i]	         #Press the I button to enter insert mode 
+    set ai	 #auto indent
+    set ts=4	 #set tab to 4 spaces
+    set et	 #save a tab as 4 spaces
+    set showmode #show what mode you are in at the bottom (command, insert...)
+    set number	 #show line numbers
+    [Esc]	 #Press the Esc Key to enter command mode
+    [ZZ]         #Press SHIFT ZZ to save and exit
+
+user$ source .vimrc
+
+#### janus
+Janus is a distribution of plug-ins and mappings for Vim, Gvim and MacVim. https://github.com/carlhuda/janus
+
+    curl -Lo- https://bit.ly/janus-bootstrap | bash
+
+---
+
+####Making shortcuts with alias
+
+    user$ vim .bash_alias
+
+Basic commands to add shortcuts for
+    
+    alias ls='ls --color=always'	
+    alias ll='ls -l'	
+    alias la='ls -A'	
+    alias la='ls -lA	
+    alias c='clear'	
+    alias vi='vim'	
+    alias machinename='ssh user@emachinename.llnl.gov'	
+   
+Add this file to your .bashrc
+
+   user$ vim .bash_aliases
+
+Add this to the end of the file
+
+    source .bash_aliases
+
+Save file, source .bashrc
+
+    user$ source .bashrc
+
+---
+
 ### Copying file to and from another computer
 * **Definitions**
   * username - your username
@@ -43,4 +94,6 @@ Once you save and exit, source the file
 
     scp shortcut-name:dir/file file 
 
-    
+---
+
+ 
