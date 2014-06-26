@@ -24,7 +24,7 @@ Janus is a distribution of plug-ins and mappings for Vim, Gvim and MacVim. https
 
 ####Making shortcuts with alias
 
-    user$ vim .bash_alias
+    user$ vim .bash_aliases
 
 Basic commands to add shortcuts for
     
