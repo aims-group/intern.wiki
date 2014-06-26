@@ -37,8 +37,12 @@ note: use same email
 1. download and install [Oracle VM VirtualBox][vm] or ask for a VMWare Key from Tony
 2. download and install [CentOS][cos] or [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
 3. Helpful [setup instructions][setup]
-3. Proceed to next section
+3. Proceed to next section (Ubuntu
  
+---
+
+####Linux (Ubuntu) setup
+
 ---
 
 ####Linux (CentOS) setup
