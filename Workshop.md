@@ -2,7 +2,10 @@
 #### basic
 vim is hard to get use to, here is a good web site for all commands http://www.tuxfiles.org/linuxhelp/vimcheat.html Just like .bashrc there is a .vimrc
 
-user$ vim .vimdc
+    user$ vim .vimdc
+
+add these to the file
+
     [i]	         #Press the I button to enter insert mode 
     set ai	 #auto indent
     set ts=4	 #set tab to 4 spaces
@@ -11,8 +14,6 @@ user$ vim .vimdc
     set number	 #show line numbers
     [Esc]	 #Press the Esc Key to enter command mode
     [ZZ]         #Press SHIFT ZZ to save and exit
-
-user$ source .vimrc
 
 #### janus
 Janus is a distribution of plug-ins and mappings for Vim, Gvim and MacVim. https://github.com/carlhuda/janus
