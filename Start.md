@@ -54,7 +54,7 @@ note: use same email
 
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
-  * It will fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
+It will fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
 
             autocmd VimEnter * NERDTree
             autocmd VimEnter * wincmd p
@@ -71,7 +71,7 @@ note: use same email
 
         sudo gem install execjs jekyll
 
-  * Test to see jekyll worked
+Test to see jekyll worked
         
             cd
             mkdir Projects
@@ -82,7 +82,7 @@ note: use same email
 
         pip --cert /usr/local/certs/my.crt install hyde
 
-  * if this fails install from source
+if this fails install from source
  
             cd
             mkdir devtools
@@ -92,7 +92,7 @@ note: use same email
             cd hyde-0.8.8.tar.gz
             sudo python setup.py install
 
-  * test to see hyde works
+test to see hyde works
 
             cd
             mkdir Projects
@@ -105,6 +105,7 @@ note: use same email
 
 7. [install java][realjava-ubuntu]
 8. [install tomcat][installtomcat-ubuntu] **optional**
+
 ---
 
 ####Linux (CentOS) setup
