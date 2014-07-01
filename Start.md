@@ -56,9 +56,9 @@ note: use same email
 
   * It will fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
 
-        autocmd VimEnter * NERDTree
-        autocmd VimEnter * wincmd p
-        let NERDTreeShowHidden=1
+            autocmd VimEnter * NERDTree
+            autocmd VimEnter * wincmd p
+            let NERDTreeShowHidden=1
 
 4. Add certs
 
@@ -73,10 +73,10 @@ note: use same email
 
   * Test to see jekyll worked
         
-        cd
-        mkdir Projects
-        jekyll new test
-        rm -rf test
+            cd
+            mkdir Projects
+            jekyll new test
+            rm -rf test
 
 5. Setup Hyde
 
@@ -84,27 +84,27 @@ note: use same email
 
   * if this fails install from source
  
-        cd
-        mkdir devtools
-        cd devtools
-        wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz#md5=a9445de65568d31dbbd03106f83751c8 --no-check-certificate
-        tar xvf hyde-0.8.8.tar.gz
-        cd hyde-0.8.8.tar.gz
-        sudo python setup.py install
+            cd
+            mkdir devtools
+            cd devtools
+            wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz#md5=a9445de65568d31dbbd03106f83751c8 --no-check-certificate
+            tar xvf hyde-0.8.8.tar.gz
+            cd hyde-0.8.8.tar.gz
+            sudo python setup.py install
 
   * test to see hyde works
 
-        cd
-        mkdir Projects
-        cd Projects
-        mkdir test
-        cd test
-        hyde create
-        cd ../
-        rm -rf test
+            cd
+            mkdir Projects
+            cd Projects
+            mkdir test
+            cd test
+            hyde create
+            cd ../
+            rm -rf test
 
-6. [install java][realjava]
-7. [install tomcat][installtomcat] **optional**
+6. [install java][realjava-ubuntu]
+7. [install tomcat][installtomcat-ubuntu] **optional**
 ---
 
 ####Linux (CentOS) setup
@@ -184,3 +184,5 @@ note: use same email
 [installepel]: http://www.thegeekstuff.com/2012/06/enable-epel-repository/
 [realjava]: http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-7-on-fedora-centos-red-hat-rhel/
 [githubssh]: https://help.github.com/articles/generating-ssh-keys
+[realjava-ubuntu]: http://news.softpedia.com/news/How-to-Install-Oracle-Java-in-Ubuntu-309861.shtml
+[installtomcat-ubuntu]: https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get
