@@ -67,7 +67,7 @@ note: use same email
          sudo wget http://adpkicert.llnl.gov/rootca.llnl.gov_LLNL%20AD%20Root%20CA.crt
          sudo mv ootca.llnl.gov_LLNL%20AD%20Root%20CA.crt my.crt
 
-4. Setup jekyll
+5. Setup jekyll
 
         sudo gem install execjs jekyll
 
@@ -78,7 +78,7 @@ note: use same email
             jekyll new test
             rm -rf test
 
-5. Setup Hyde
+6. Setup Hyde
 
         pip --cert /usr/local/certs/my.crt install hyde
 
@@ -103,8 +103,8 @@ note: use same email
             cd ../
             rm -rf test
 
-6. [install java][realjava-ubuntu]
-7. [install tomcat][installtomcat-ubuntu] **optional**
+7. [install java][realjava-ubuntu]
+8. [install tomcat][installtomcat-ubuntu] **optional**
 ---
 
 ####Linux (CentOS) setup
