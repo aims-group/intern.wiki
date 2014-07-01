@@ -108,7 +108,7 @@ note: use same email
 
 ---
 
-####Linux (CentOS) setup
+####Linux (CentOS) setup (incomplete)
 1. install all the packages
 
         sudo yum install git bash-completion vim curl fortune-mod gd gd-devel php-gd
