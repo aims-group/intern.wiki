@@ -44,7 +44,7 @@ note: use same email
 ####Linux (Ubuntu) setup
 1. install all the packages
 
-        sudo apt-get install git bash-completion vim curl fortune-mod php5-gd php5 mysql-server mysql-server mysql-client php5-mysql libsvn-dev ant sudo wget ruby nodejs rake python python-setuptools python3 python3-setuptools
+        sudo apt-get install git bash-completion vim curl fortune-mod php5-gd php5 mysql-server mysql-server mysql-client php5-mysql libsvn-dev ant sudo wget ruby nodejs rake python python-setuptools python-pip python3 python3-setuptools python3-pip
 
 2. update .bashrc
 
@@ -54,26 +54,54 @@ note: use same email
 
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
-It will fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
+  * It will fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
 
         autocmd VimEnter * NERDTree
         autocmd VimEnter * wincmd p
         let NERDTreeShowHidden=1
-        :colorscheme Vividchalk
 
 4. Add certs
 
-         mkdir /usr/local/certs
+         sudo mkdir /usr/local/certs
          cd /usr/local/certs
-         wget mc
+         sudo wget http://adpkicert.llnl.gov/rootca.llnl.gov_LLNL%20AD%20Root%20CA.crt
+         sudo mv ootca.llnl.gov_LLNL%20AD%20Root%20CA.crt my.crt
 
 4. Setup jekyll
 
-        gem install jekyll
+        sudo gem install execjs jekyll
+
+  * Test to see jekyll worked
+        
+        cd
+        mkdir Projects
+        jekyll new test
+        rm -rf test
 
 5. Setup Hyde
 
-        pip install hyde
+        pip --cert /usr/local/certs/my.crt install hyde
+
+  * if this fails install from source
+ 
+        cd
+        mkdir devtools
+        cd devtools
+        wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz#md5=a9445de65568d31dbbd03106f83751c8 --no-check-certificate
+        tar xvf hyde-0.8.8.tar.gz
+        cd hyde-0.8.8.tar.gz
+        sudo python setup.py install
+
+  * test to see hyde works
+
+        cd
+        mkdir Projects
+        cd Projects
+        mkdir test
+        cd test
+        hyde create
+        cd ../
+        rm -rf test
 
 6. [install java][realjava]
 7. [install tomcat][installtomcat] **optional**
