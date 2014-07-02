@@ -150,12 +150,6 @@ note: use same email
         git clone git@github.com:username/username.github.io.git
         git clone git@github.com:username/dot.git
 
----
-
-
-
----
-
 [github]: https://github.com
 [gravatar]: https://en.gravatar.com/site/login
 [stackoverflow]: http://stackoverflow.com
