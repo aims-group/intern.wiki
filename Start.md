@@ -152,14 +152,7 @@ note: use same email
 
 ---
 
-####Reading
-1. [jekyll]
-2. [hyde]
-3. [bootstrap]
-4. [python]
-5. [django]
-6. [git]
-7. [markdown]
+
 
 ---
 
@@ -168,16 +161,9 @@ note: use same email
 [stackoverflow]: http://stackoverflow.com
 [macbrew]: http://brew.sh 
 [janus]: https://github.com/carlhuda/janus
-[jekyll]: http://jekyllrb.com
-[hyde]: http://hyde.github.io
-[bootstrap]: http://getbootstrap.com
-[python]: https://www.python.org
-[django]: https://www.djangoproject.com
-[git]: http://git-scm.com
 [vm]: http://download.virtualbox.org/virtualbox/4.3.12/VirtualBox-4.3.12-93733-OSX.dmg
 [cos]: http://centos.mirror.nac.net/6.5/isos/x86_64/CentOS-6.5-x86_64-bin-DVD1.iso
 [ubuntu]: http://releases.ubuntu.com/14.04/ubuntu-14.04-desktop-amd64.iso
-[markdown]: http://github.github.com/github-flavored-markdown/
 [setup]: http://extr3metech.wordpress.com/2012/10/25/centos-6-3-installation-in-virtual-box-with-screenshots/
 [installruby]: https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
 [installpython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
