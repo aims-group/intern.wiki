@@ -11,6 +11,7 @@ note: use same email
 ---
 
 ### Don't forget to open your ports!
+And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 ---
 ####Mac setup
