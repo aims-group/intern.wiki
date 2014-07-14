@@ -44,7 +44,7 @@ note: use same email
 ####Linux (Ubuntu) setup
 1. install all the packages
 
-        sudo apt-get install git bash-completion vim curl fortune-mod php5-gd php5 mysql-server mysql-server mysql-client php5-mysql libsvn-dev ant sudo wget ruby nodejs rake python python-setuptools python-pip python3 python3-setuptools python3-pip
+        sudo apt-get install git bash-completion vim curl fortune-mod php5-gd php5 mysql-server mysql-server mysql-client php5-mysql libsvn-dev ant sudo wget ruby nodejs rake python python-setuptools python-pip python3 python3-setuptools python3-pip python3-yaml
 
 2. update .bashrc
 
