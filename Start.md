@@ -96,9 +96,6 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 ---
 
-
----
-
 ####GitHub setup
 1. create repo dot
 2. create repo username.github.io
