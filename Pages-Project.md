@@ -33,6 +33,7 @@ Your site should be up online at http://username.github.io Time to convert the s
 5. copy new markdown files in to hyde project
 
         cd ~/projects/webshooter/completed_files
+        chmod 775 *.html
         cp *.html ../../username-hyde/content
 
 6. test hyde site
