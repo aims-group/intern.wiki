@@ -36,9 +36,9 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 #### VM setup on a Mac
 
 1. download and install [Oracle VM VirtualBox][vm] or ask for a VMWare Key from Tony
-2. download and install [CentOS][cos] or [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
+2. download and install [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
 3. Helpful [setup instructions][setup]
-3. Proceed to next section (Ubuntu
+3. Proceed to next section (Ubuntu)
  
 ---
 
@@ -115,7 +115,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
         sudo yum install git bash-completion vim curl fortune-mod gd gd-devel php-gd
         curl -Lo- https://bit.ly/janus-bootstrap | bash
 
-2. [install epel repo][installepel]
+2. [install epel repo][installepel] (Error)
 
         sudo yum install php mysql-server mysql php-mysql svn ant sudo wget
 
