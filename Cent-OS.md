@@ -25,3 +25,10 @@
 
 6. [install java][realjava]
 7. [install tomcat][installtomcat] **optional**
+
+[setup]: http://extr3metech.wordpress.com/2012/10/25/centos-6-3-installation-in-virtual-box-with-screenshots/
+[installruby]: https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-centos-6
+[installpython]: http://toomuchdata.com/2014/02/16/how-to-install-python-on-centos/
+[installtomcat]: http://www.davidghedini.com/pg/entry/install_tomcat_7_on_centos
+[installepel]: http://www.thegeekstuff.com/2012/06/enable-epel-repository/
+[realjava]: http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-7-on-fedora-centos-red-hat-rhel/
