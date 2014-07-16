@@ -24,8 +24,8 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 1. download and install [Oracle VM VirtualBox][vm]
 2. download and install [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
-3. Helpful [setup instructions][setup]
-3. Proceed to next section (Ubuntu)
+3. make sure to install the VirtualBox tools on to the VM 
+4. Proceed to next section (Ubuntu)
  
 ---
 
