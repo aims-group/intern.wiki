@@ -15,27 +15,14 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 ---
 ####Mac setup
-1. Download and install xcode & command line tools from the LLNL software manager
-2. [macbrew]
-        
-        ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
-        brew doctor
-        brew install fortune
-        brew install bash-completion
-        brew install git
-        brew install macvim
-        brew install ruby
-        gem install jekyll
-
-3. [janus] (vim)
-
-        curl -Lo- https://bit.ly/janus-bootstrap | bash
-
+1. Download and install these from MacPatch / Software Catalog
+  * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz
+  * Stretch Break, Java 1.7, Xcode, Command Line Tools
 ---
 
 #### VM setup on a Mac
 
-1. download and install [Oracle VM VirtualBox][vm] or ask for a VMWare Key from Tony
+1. download and install [Oracle VM VirtualBox][vm]
 2. download and install [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
 3. Helpful [setup instructions][setup]
 3. Proceed to next section (Ubuntu)
@@ -109,33 +96,6 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 ---
 
-####Linux (CentOS) setup (incomplete)
-1. install all the packages
-
-        sudo yum install git bash-completion vim curl fortune-mod gd gd-devel php-gd
-        curl -Lo- https://bit.ly/janus-bootstrap | bash
-
-2. [install epel repo][installepel] (Error)
-
-        sudo yum install php mysql-server mysql php-mysql svn ant sudo wget
-
-3. No really install all the packages
-
-        wget https://raw.githubusercontent.com/mattben/webshooter/master/esgf_preinstaller.py
-        chmod 755 esgf_preinstaller.py
-        python esgf_preinstaller.py
-        sudo yum install *what the script says*
-
-4. [install ruby][installruby]
-
-        gem install jekyll
-
-5. [install python][installpython]
-
-        pip install hyde
-
-6. [install java][realjava]
-7. [install tomcat][installtomcat] **optional**
 
 ---
 
