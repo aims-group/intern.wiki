@@ -7,7 +7,7 @@ Write a python script that reports back the number of repos (and there names) fo
 1. main calls load_orgs()
 2. load_orgs() read in orgs.txt (one org per line) in to a list
 3. main calls report_orgs()
-4. report_orgs() for each org in orgs_list print "total number or repos is X" followed by a list of names
+4. report_orgs() for each org in orgs_list print "total number or repos is X" followed by a list of names (*hint*)
 
 **example**
 
@@ -34,3 +34,7 @@ github.py
       webengine
       ...
     ending 
+
+**Step 2**
+
+add a flag to only show repo counts and not the list of there names
