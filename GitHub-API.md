@@ -3,6 +3,7 @@ Starting documentation https://developer.github.com/v3/
 Write a python script that reports back the number of repos (and there names) for each organization stored in a flat file. Do each of the following in a function so we can add features as we go.
 
 **Step one**
+
 1. main calls load_orgs()
 2. load_orgs() read in orgs.txt (one org per line) in to a list
 3. main calls report_orgs()
