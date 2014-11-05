@@ -11,8 +11,9 @@
 ### Videos to watch
 * [Social Networking for Developers - Part 1][part1]
 * [Social Networking for Developers - Part 2][part2]
-* [Episode 1 "Sales Guy vs Web Dude"][twsid]
+* [The website is down][twsid]
 * [A lightning talk by Gary Bernhardt from CodeMash 2012][wat]
+* [pawned][pawned]
 
 ### Tutorias
 [code.org][code]
@@ -28,3 +29,4 @@
 [part1]: http://channel9.msdn.com/Shows/HanselminutesOn9/Hanselminutes-on-9-Social-Networking-for-Developers-Part-1-Every-Developer-Needs-a-Blog
 [part2]: http://channel9.msdn.com/Shows/HanselminutesOn9/Hanselminutes-on-9-Social-Networking-for-Developers-Part-2-Make-your-Blog-Suck-Less
 [code]: http://code.org
+[pawned]: https://www.youtube.com/watch?v=U4oB28ksiIo
