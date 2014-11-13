@@ -3,6 +3,7 @@
 * [Scott Hanselman][scott]
 * [Joel Spolsky][joel]
 * [John Cook][john]
+* [Steve Y][steve]
 
 ### Blog Post to read
 * [A Pragmatic Quick Reference][quick]
@@ -30,3 +31,4 @@
 [part2]: http://channel9.msdn.com/Shows/HanselminutesOn9/Hanselminutes-on-9-Social-Networking-for-Developers-Part-2-Make-your-Blog-Suck-Less
 [code]: http://code.org
 [pawned]: https://www.youtube.com/watch?v=U4oB28ksiIo
+[steve]: http://steve-yegge.blogspot.com/
