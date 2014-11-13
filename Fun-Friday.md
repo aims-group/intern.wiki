@@ -3,7 +3,7 @@
 * [Scott Hanselman][scott]
 * [Joel Spolsky][joel]
 * [John Cook][john]
-* [Steve Y][steve]
+* [Steve Yegge][steve]
 
 ### Blog Post to read
 * [A Pragmatic Quick Reference][quick]
