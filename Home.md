@@ -15,7 +15,8 @@ Welcome to the intern wiki!
 4. [python]
 5. [django]
 6. [git]
-7. [markdown] | [demo]
+7. [hub]
+8. [markdown] | [demo]
 
 [jekyll]: http://jekyllrb.com
 [hyde]: http://hyde.github.io
@@ -23,5 +24,6 @@ Welcome to the intern wiki!
 [python]: https://www.python.org
 [django]: https://www.djangoproject.com
 [git]: http://git-scm.com
+[hub]: https://hub.github.com
 [markdown]: http://github.github.com/github-flavored-markdown/
 [demo]: http://dillinger.io
