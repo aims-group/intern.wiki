@@ -42,7 +42,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
-4. It will fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
+4. It may fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
 
         autocmd VimEnter * NERDTree
         autocmd VimEnter * wincmd p
