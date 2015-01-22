@@ -53,7 +53,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
          sudo mkdir /usr/local/certs
          cd /usr/local/certs
          sudo wget http://adpkicert.llnl.gov/rootca.llnl.gov_LLNL%20AD%20Root%20CA.crt
-         sudo mv ootca.llnl.gov_LLNL%20AD%20Root%20CA.crt my.crt
+         sudo mv rootca.llnl.gov_LLNL\ AD\ Root\ CA.crt my.crt
 
 6. Setup jekyll
 
