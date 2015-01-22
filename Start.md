@@ -77,7 +77,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
         cd devtools
         wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz#md5=a9445de65568d31dbbd03106f83751c8 --no-check-certificate
         tar xvf hyde-0.8.8.tar.gz
-        cd hyde-0.8.8.tar.gz
+        cd hyde-0.8.8/
         sudo python setup.py install
 
 10. test to see hyde works
