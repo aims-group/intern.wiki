@@ -83,3 +83,4 @@ Your site should be up online at http://username.github.io Time to convert the s
         jekyll build
 
 ####Django
+re create you static website as a django app
