@@ -71,11 +71,11 @@ Your site should be up online at http://username.github.io Time to convert the s
 
         cd ~/projects/webshooter/completed_files
 
-5. copy new markdown files in to hyde project
+5. copy new markdown files in to jekyll project
 
         cd ~/projects/webshooter/completed_files
-        chmod 775 *.html
-        cp *.html ../../username-jekyll/content
+        chmod 775 *.md
+        cp *.md ../../username-jekyll/
 
 6. test jekyll site
 
