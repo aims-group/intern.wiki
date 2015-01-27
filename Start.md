@@ -69,6 +69,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 8. Setup Hyde
 
         pip --cert /usr/local/certs/my.crt install hyde
+        sudo pip install BeautifulSoup4
 
 9. If this fails install from source
  
