@@ -13,6 +13,7 @@
 * [Social Networking for Developers - Part 1][part1]
 * [Social Networking for Developers - Part 2][part2]
 * [The website is down][twsid]
+* [A Conference Call in Real Life][accirl]
 * [A lightning talk by Gary Bernhardt from CodeMash 2012][wat]
 * [pawned][pawned]
 
@@ -32,3 +33,4 @@
 [code]: http://code.org
 [pawned]: https://www.youtube.com/watch?v=U4oB28ksiIo
 [steve]: http://steve-yegge.blogspot.com/
+[accirl]: https://www.youtube.com/watch?v=DYu_bGbZiiQ
