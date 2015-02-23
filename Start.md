@@ -18,7 +18,6 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 1. Download and install these from MacPatch / Software Catalog
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools
 2. Download and install
-  * VirtualBox
   * Sublime
 
 ---
@@ -26,13 +25,12 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 ####Windows setup
 1. coming soon
 2. Download and install
-  * VirtualBox
   * Sublime
   * NotePad ++
 
 ---
 
-#### VM setup on a Mac
+#### VM setup
 
 1. download and install [Oracle VM VirtualBox][vm]
 2. download and install [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
