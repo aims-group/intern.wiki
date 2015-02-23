@@ -3,7 +3,9 @@ name | title | start | end
 [Matthew Harris][mattben] | Mentor | May 2012 | 
 [Ben Carlsson][bencarlsson] | Summer Intern | May 2013 | August 2013
 [Brandon Pitts][bjpitts] | Summer Intern | June 2014 | September 2014 |
+[Sterling Baldwin][sterlingbaldwin] | Six Month Intern | January 2015 | August 2015
 
 [mattben]: https://github.com/mattben
 [bencarlsson]: https://github.com/glacials
 [bjpitts]: https://github.com/bjpitts
+[sterlingbaldwin]: https://github.com/sterlingbaldwin
