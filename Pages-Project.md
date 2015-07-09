@@ -65,7 +65,7 @@ Your site should be up online at http://username.github.io Time to convert the s
 3. Use webengine.py to generate the markdown pages for the hyde site
 
         cd ~/projects/webshooter
-        python webengine.py http://username.github.io http://username.github.io media/images site jekyll
+        python2 webengine.py http://username.github.io http://username.github.io media/images site jekyll
 
 4. edit / review new markdown files 
 
