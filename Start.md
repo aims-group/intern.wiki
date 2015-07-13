@@ -19,34 +19,10 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools
 2. Download and install
   * Sublime
-
----
-
-####Windows setup
-1. coming soon
-2. Download and install
-  * Sublime
-  * NotePad ++
-
----
-
-#### VM setup
-
-1. download and install [Oracle VM VirtualBox][vm]
-2. download and install [Ubuntu][ubuntu] (any other flavor of Linux your on your own)
-3. make sure to install the VirtualBox tools on to the VM 
-4. Proceed to next section (Ubuntu)
+  * Mou
  
----
+3. update bash
 
-####Linux (Ubuntu) setup
-1. install all the packages
-
-        sudo apt-get install git bash-completion vim curl fortune-mod php5-gd php5 mysql-server mysql-server mysql-client php5-mysql libsvn-dev ant sudo wget ruby nodejs rake python python-setuptools python-pip python3 python3-setuptools python3-pip python3-yaml
-
-2. update .bashrc
-
-        export GIT_SSL_NO_VERIFY=1
 
 3. Setup vim
 
@@ -60,14 +36,32 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 5. Add certs
 
-         sudo mkdir /usr/local/certs
+         mkdir /usr/local/certs
          cd /usr/local/certs
          sudo wget http://adpkicert.llnl.gov/rootca.llnl.gov_LLNL%20AD%20Root%20CA.crt
          sudo mv rootca.llnl.gov_LLNL\ AD\ Root\ CA.crt my.crt
 
+6. Setup wget
+
+        cd ~/workbench/
+        curl -O http://ftp.gnu.org/gnu/wget/wget-1.16.tar.gz
+        tar -xzf wget-1.16.tar.gz
+        cd wget-1.16
+        ./configure --with-ssl=openssl --prefix=/Users/username/workbench/wget
+        make && make install  
+        
+        #add this next line to your ~/.bash_aliases
+        alias wget='/Users/username/workbench/wget'
+
+        #source and test
+        source ~/.bash_profile
+        wget --help
+
+7. Setup Python
+
 6. Setup jekyll
 
-        sudo gem install execjs jekyll
+       gem install execjs jekyll
 
 7. Test to see jekyll worked
         
