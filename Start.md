@@ -20,6 +20,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 2. Download and install
   * Sublime
   * Mou
+  * MacVIM
  
 3. update bash
 
