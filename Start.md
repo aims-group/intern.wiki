@@ -18,7 +18,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 1. Download and install these from MacPatch / Software Catalog
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools, Cisco Jabber Client
 
-2. Download and install (save .app files to /Users/USERNAME/Applicatons
+2. Download and install (save .app files to `/Users/USERNAME/Applications`)
   * [Sublime][sublime]
   * [Mou][mou]
   * [MacVIM][macvim]
