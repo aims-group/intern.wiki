@@ -30,7 +30,7 @@ note: use personal / school email
   * [MacVIM][macvim]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
 
-3. Update bash: Click on Terminal in the Dock
+3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
         cd
         mkdir workbench
@@ -41,7 +41,7 @@ note: use personal / school email
         cp .bash* ~/
         cp .vimrc ~/
         cd
-        vim .bashrc   #change all USERNAME to your user name save exit file
+        vim .bash_aliases   #change all USERNAME to your user name save exit file 
         source .bash_profile
 
   * Now we can use all the alias shortcuts python2, python3, pip2, pip3, wget, sublime, ...
@@ -200,3 +200,4 @@ note: use personal / school email
 [sublime]: http://c758482.r82.cf2.rackcdn.com/Sublime%20Text%202.0.2.dmg
 [mou]: http://25.io/mou/download/Mou.zip
 [macvim]: http://download.cnet.com/MacVim/3000-2351_4-75331301.html
+[vimt]: http://vim.wikia.com/wiki/Tutorial
