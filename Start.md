@@ -81,20 +81,20 @@ note: use personal / school email
  
           cd ~/workbench
 
-          wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz --no-check-certificate
+          wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz 
           tar xf Python-2.7.8.tar.xz
           cd Python-2.7.8
           ./configure --prefix=/Users/USERNAME/workbench/Python2
           make && make install    
           cd ../
     
-          wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz --no-check-certificate
+          wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz 
           tar -zxvf setuptools-1.1.4.tar.gz 
           cd setuptools-1.1.4
           /Users/USERNAME/workbench/python2 setup.py install --user
           cd ../
     
-          wget http://pypi.python.org/packages/source/p/pip/pip-1.4.1.tar.gz --no-check-certificate
+          wget http://pypi.python.org/packages/source/p/pip/pip-1.4.1.tar.gz 
           tar -zxvf pip-1.4.1.tar.gz
           cd pip-1.4.1
           /Users/USERNAME/workbench/python2 setup.py install --user
@@ -108,20 +108,20 @@ note: use personal / school email
  
           cd ~/workbench
 
-          wget http://www.python.org/ftp/python/3.3.3/Python-3.3.3.tgz --no-check-certificate 
+          wget http://www.python.org/ftp/python/3.3.3/Python-3.3.3.tgz 
           tar xf Python-3.3.3.tgz 
           cd Python-3.3.3
           ./configure --prefix=/Users/USERNAME/workbench/Python3
           make && make install
           cd ../
     
-          wget https://pypi.python.org/packages/source/s/setuptools/setuptools-5.3.tar.gz --no-check-certificate
+          wget https://pypi.python.org/packages/source/s/setuptools/setuptools-5.3.tar.gz 
           tar -zxvf setuptools-5.3.tar.gz 
           cd setuptools-5.3
           /Users/USERNAME/workbench/python3 setup.py install --user
           cd ../
     
-          wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz --no-check-certificate
+          wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz 
           tar -zxvf pip-1.5.6.tar.gz
           cd pip-1.5.6
           /Users/username/workbench/python3 setup.py install --user
