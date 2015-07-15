@@ -14,6 +14,16 @@ note: use personal / school email
 1. Download and install these from MacPatch / Software Catalog
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools, Cisco Jabber Client
 
+2. Configure your Mac  
+  * Open settings, mouse, change right click from primary action to secondary action
+  * Click the background to have finder show up at the top menu bar, click Finder, Preferences. Under General un-check all four options for 'Show these items on the desktop:' Under Sidebar, Favorites check the house with your computers name next to it.
+  * Remove all icons from the dock but Finder, Settings, Safari
+  * Press `Apple` & `spacebar` type in Terminal and press enter
+  * Right click on Terminal, Options, Keep in dock
+  * Press `Apple` & `spacebar` type in Firefox and press enter
+  * Right click on Firefox, Options, Keep in dock
+  * Click Finder in the Dock, your computers name. Right Click and create a new folder 'Applications'
+
 2. Download and install (save .app files to `/Users/USERNAME/Applications`)
   * [Sublime][sublime]
   * [Mou][mou]
