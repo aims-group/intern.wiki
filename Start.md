@@ -61,17 +61,17 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
         wget --help
 
 7. Setup Python
-* [current support versions](http://www.python.org/getit/)
-* [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
+  * [current support versions](http://www.python.org/getit/)
+  * [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
  
-        cd ~/workbench
+             cd ~/workbench
 
-        wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
-        tar xf Python-2.7.8.tar.zx 
-        cd Python-2.7.8
-        ./configure --prefix=/Users/username/workbench/Python2
-        make && make install    
-        cd ../
+             wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
+             tar xf Python-2.7.8.tar.zx 
+             cd Python-2.7.8
+             ./configure --prefix=/Users/username/workbench/Python2
+             make && make install    
+             cd ../
     
     wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz --no-check-certificate
     tar -zxvf setuptools-1.1.4.tar.gz 
