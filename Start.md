@@ -42,8 +42,8 @@ note: use personal / school email
 
   * to update vim (janus)
 
-        cd ~/.vim
-        rake
+          cd ~/.vim
+          rake
 
 5. Add this to the end of the .vimrc file `vim .vimrc`
 
