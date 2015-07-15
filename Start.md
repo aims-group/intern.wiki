@@ -102,7 +102,7 @@ note: use personal / school email
 
   * now that we have python 2.7 and pip 2.7 we can install python packages
 
-          /Users/USERNAME/.local/bin/pip-2.7 install X
+          pip2 install vituralenv
 
   * [Python 3.3.3](http://www.python.org/getit/releases/3.3.3/)
  
@@ -129,12 +129,12 @@ note: use personal / school email
 
   * now that we have python 3.3 and pip 3.3 we can install python packages
 
-          /Users/USERNAME/.local/bin/pip3.3 install X
+          pip3 install virtualenv
 
   * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
 
-          /Users/USERNAME/workbench/Python2/bin/virtualenv env
-          /Users/USERNAME/workbench/Python3/bin/virtualenv env
+          virtualenv2 env  # for Python2
+          virtualenv3 env  # for Python3
 
 8. Setup jekyll
 
