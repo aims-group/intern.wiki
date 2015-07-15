@@ -20,18 +20,33 @@ note: use personal / school email
   * [MacVIM][macvim]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
 
-3. Setup vim
+3. update bash
+
+        cd
+        mkdir workbench
+        mkdir projects
+        cd projects
+        git clone https://github.com/aims-group/intern.git
+        cd intern/basic-dot
+        cp .bash* ~/
+        cp .vimrc ~/
+        vim .bahrc   #change all USERNAME to your user name save exit file
+        source .bash_profile
+
+  * Now we can use all the alias shortcuts python2, python3, pip2, pip3, wget, sublime, ...
+
+4. Setup vim
 
         cd
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
-4. Add this to the end of the .vimrc file `vim .vimrc`
+5. Add this to the end of the .vimrc file `vim .vimrc`
 
         autocmd VimEnter * NERDTree
         autocmd VimEnter * wincmd p
         let NERDTreeShowHidden=1
 
-5. Setup wget
+6. Setup wget
 
         cd ~/workbench/
         curl -O http://ftp.gnu.org/gnu/wget/wget-1.16.tar.gz
@@ -40,14 +55,11 @@ note: use personal / school email
         ./configure --with-ssl=openssl --prefix=/Users/USERNAME/workbench/wget
         make && make install  
         
-        #add this next line to your ~/.bash_aliases
-        alias wget='/Users/USERNAME/workbench/wget'
-
         #source and test
         source ~/.bash_profile
         wget --help
 
-6. Setup Python
+7. Setup Python
   * [current support versions](http://www.python.org/getit/)
   * [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
  
@@ -108,21 +120,6 @@ note: use personal / school email
 
           /Users/USERNAME/workbench/Python2/bin/virtualenv env
           /Users/USERNAME/workbench/Python3/bin/virtualenv env
-
-7. update bash
-
-        cd
-        mkdir workbench
-        mkdir projects
-        cd projects
-        git clone https://github.com/aims-group/intern.git
-        cd intern/basic-dot
-        cp .bash* ~/
-        cp .vimrc ~/
-        vim .bahrc   #change all USERNAME to your user name save exit file
-        source .bash_profile
-
-  * Now we can use all the alias shortcuts python2, python3, pip2, pip3, wget, sublime, ...
 
 8. Setup jekyll
 
