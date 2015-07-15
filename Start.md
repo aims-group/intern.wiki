@@ -40,6 +40,7 @@ note: use personal / school email
         cd intern/basic-dot
         cp .bash* ~/
         cp .vimrc ~/
+        cd
         vim .bashrc   #change all USERNAME to your user name save exit file
         source .bash_profile
 
