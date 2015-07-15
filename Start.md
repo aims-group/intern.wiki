@@ -40,6 +40,11 @@ note: use personal / school email
         cd
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
+  * to update vim (janus)
+
+        cd ~/.vim
+        rake
+
 5. Add this to the end of the .vimrc file `vim .vimrc`
 
         autocmd VimEnter * NERDTree
