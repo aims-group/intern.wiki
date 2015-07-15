@@ -91,13 +91,13 @@ note: use personal / school email
           wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz 
           tar -zxvf setuptools-1.1.4.tar.gz 
           cd setuptools-1.1.4
-          /Users/USERNAME/workbench/Python2 setup.py install --user
+          /Users/USERNAME/workbench/Python2/bin/python2 setup.py install --user
           cd ../
     
           wget http://pypi.python.org/packages/source/p/pip/pip-1.4.1.tar.gz 
           tar -zxvf pip-1.4.1.tar.gz
           cd pip-1.4.1
-          /Users/USERNAME/workbench/Python2 setup.py install --user
+          /Users/USERNAME/workbench/Python2/bin/python2 setup.py install --user
           cd ../
 
   * now that we have python 2.7 and pip 2.7 we can install python packages
@@ -118,13 +118,13 @@ note: use personal / school email
           wget https://pypi.python.org/packages/source/s/setuptools/setuptools-5.3.tar.gz 
           tar -zxvf setuptools-5.3.tar.gz 
           cd setuptools-5.3
-          /Users/USERNAME/workbench/Python3 setup.py install --user
+          /Users/USERNAME/workbench/Python3/bin/python3 setup.py install --user
           cd ../
     
           wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz 
           tar -zxvf pip-1.5.6.tar.gz
           cd pip-1.5.6
-          /Users/username/workbench/Python3 setup.py install --user
+          /Users/username/workbench/Python3/bin/python3 setup.py install --user
           cd ../
 
   * now that we have python 3.3 and pip 3.3 we can install python packages
