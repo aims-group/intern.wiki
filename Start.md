@@ -1,7 +1,7 @@
 ---
 
 ####Basic Accounts
-note: use same email
+note: use personal / school email
 
 1. create a [github] account
 2. create a [gravatar] account
@@ -18,41 +18,42 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 1. Download and install these from MacPatch / Software Catalog
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools
 2. Download and install
-  * Sublime
-  * Mou
-  * MacVIM
+  * [Sublime][sublime]
+  * [Mou][mou]
+  * [MacVIM][macvim]
  
 3. update bash
 
+        cd
+        mkdir workbench
+        mkdir projects
+        cd projects
+        git clone https://github.com/aims-group/intern.git
+        cd intern/basic-dot
+        cp .bash* ~/
+        cp .vimrc ~/
 
 3. Setup vim
 
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
-4. It may fail but that is okay, its not a package we care about, next add this to the end of the .vimrc file
+4. Add this to the end of the .vimrc file `vim .vimrc`
 
         autocmd VimEnter * NERDTree
         autocmd VimEnter * wincmd p
         let NERDTreeShowHidden=1
 
-5. Add certs
-
-         mkdir /usr/local/certs
-         cd /usr/local/certs
-         sudo wget http://adpkicert.llnl.gov/rootca.llnl.gov_LLNL%20AD%20Root%20CA.crt
-         sudo mv rootca.llnl.gov_LLNL\ AD\ Root\ CA.crt my.crt
-
-6. Setup wget
+5. Setup wget
 
         cd ~/workbench/
         curl -O http://ftp.gnu.org/gnu/wget/wget-1.16.tar.gz
         tar -xzf wget-1.16.tar.gz
         cd wget-1.16
-        ./configure --with-ssl=openssl --prefix=/Users/username/workbench/wget
+        ./configure --with-ssl=openssl --prefix=/Users/USERNAME/workbench/wget
         make && make install  
         
         #add this next line to your ~/.bash_aliases
-        alias wget='/Users/username/workbench/wget'
+        alias wget='/Users/USERNAME/workbench/wget'
 
         #source and test
         source ~/.bash_profile
@@ -66,39 +67,30 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 
 7. Test to see jekyll worked
         
-        cd
-        mkdir Projects
+        cd ~/projects
         jekyll new test
         rm -rf test
 
 8. Setup Hyde
 
-        pip --cert /usr/local/certs/my.crt install hyde
-        sudo pip install BeautifulSoup4
+        pip2 install hyde BeautifulSoup4
 
 9. If this fails install from source
  
-        cd
-        mkdir devtools
-        cd devtools
+        cd ~/workbench
         wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz#md5=a9445de65568d31dbbd03106f83751c8 --no-check-certificate
         tar xvf hyde-0.8.8.tar.gz
         cd hyde-0.8.8/
-        sudo python setup.py install
+        python2 setup.py install --user
 
 10. test to see hyde works
 
-        cd
-        mkdir Projects
-        cd Projects
+        cd ~/projects
         mkdir test
         cd test
         hyde create
         cd ../
         rm -rf test
-
-11. [install java][realjava-ubuntu]
-12. [install tomcat][installtomcat-ubuntu] **optional**
 
 ---
 
@@ -108,11 +100,9 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 3. create [ssh key][githubssh] and save to github
 4. clone repos
 
-        cd
-        mkdir Projects
-        cd Projects
-        git clone git@github.com:username/username.github.io.git
-        git clone git@github.com:username/dot.git
+        cd ~/projects
+        git clone git@github.com:USERNAME/USERNAME.github.io.git
+        git clone git@github.com:USERNAME/dot.git
 
 [github]: https://github.com
 [gravatar]: https://en.gravatar.com/site/login
@@ -131,3 +121,6 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
 [githubssh]: https://help.github.com/articles/generating-ssh-keys
 [realjava-ubuntu]: http://news.softpedia.com/news/How-to-Install-Oracle-Java-in-Ubuntu-309861.shtml
 [installtomcat-ubuntu]: https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get
+[sublime]: http://c758482.r82.cf2.rackcdn.com/Sublime%20Text%202.0.2.dmg
+[mou]: http://25.io/mou/download/Mou.zip
+[macvim]: http://download.cnet.com/MacVim/3000-2351_4-75331301.html
