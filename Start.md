@@ -30,7 +30,7 @@ note: use personal / school email
   * [MacVIM][macvim]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
 
-3. update bash
+3. Update bash: Click on Terminal in the Dock
 
         cd
         mkdir workbench
