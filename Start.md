@@ -152,15 +152,7 @@ note: use personal / school email
 
         pip2 install hyde BeautifulSoup4
 
-11. If this fails install from source
- 
-        cd ~/workbench
-        wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz --no-check-certificate
-        tar xvf hyde-0.8.8.tar.gz
-        cd hyde-0.8.8/
-        python2 setup.py install --user
-
-12. test to see hyde works
+11. test to see hyde works
 
         cd ~/projects
         mkdir test
