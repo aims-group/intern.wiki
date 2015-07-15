@@ -10,10 +10,6 @@ note: use personal / school email
 
 ---
 
-### Don't forget to open your ports!
-And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
-
----
 ####Mac setup
 1. Download and install these from MacPatch / Software Catalog
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools, Cisco Jabber Client
@@ -22,7 +18,8 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
   * [Sublime][sublime]
   * [Mou][mou]
   * [MacVIM][macvim]
- 
+  * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
+
 3. Setup vim
 
         cd
