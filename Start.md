@@ -44,7 +44,7 @@ note: use personal / school email
         vim .bash_aliases   #change all USERNAME to your user name save exit file 
         source .bash_profile
 
-  * Now we can use all the alias shortcuts python2, python3, pip2, pip3, wget, sublime, ...
+  * Now we can use all the alias shortcuts sublime, macvim, mou
 
 4. Setup vim
 
