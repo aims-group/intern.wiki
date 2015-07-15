@@ -131,8 +131,7 @@ note: use personal / school email
 
           /Users/USERNAME/.local/bin/pip3.3 install X
 
-  * Virtual ENV
-  * [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
+  * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
 
           /Users/USERNAME/workbench/Python2/bin/virtualenv env
           /Users/USERNAME/workbench/Python3/bin/virtualenv env
