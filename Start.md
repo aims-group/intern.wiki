@@ -121,9 +121,10 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
         cd intern/basic-dot
         cp .bash* ~/
         cp .vimrc ~/
-        vim .bahrc
+        vim .bahrc   #change all USERNAME to your user name save exit file
+        source .bash_profile
 
-        change all USERNAMEs
+  * Now we can use all the alias shortcuts python2, python3, pip2, pip3, wget, sublime, ...
 
 8. Setup jekyll
 
