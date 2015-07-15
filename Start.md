@@ -64,9 +64,9 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
   * [current support versions](http://www.python.org/getit/)
   * [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
  
-           cd ~/workbench
+        cd ~/workbench
 
-           wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
+        wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
              tar xf Python-2.7.8.tar.zx 
              cd Python-2.7.8
              ./configure --prefix=/Users/username/workbench/Python2
