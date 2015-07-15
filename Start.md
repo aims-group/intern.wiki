@@ -30,7 +30,7 @@ note: use personal / school email
         cd intern/basic-dot
         cp .bash* ~/
         cp .vimrc ~/
-        vim .bahrc   #change all USERNAME to your user name save exit file
+        vim .bashrc   #change all USERNAME to your user name save exit file
         source .bash_profile
 
   * Now we can use all the alias shortcuts python2, python3, pip2, pip3, wget, sublime, ...
