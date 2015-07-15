@@ -81,8 +81,8 @@ note: use personal / school email
  
           cd ~/workbench
 
-          wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.gz --no-check-certificate
-          tar xf Python-2.7.8.tar.gz
+          wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz --no-check-certificate
+          tar xf Python-2.7.8.tar.xz
           cd Python-2.7.8
           ./configure --prefix=/Users/USERNAME/workbench/Python2
           make && make install    
