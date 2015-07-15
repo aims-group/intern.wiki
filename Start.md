@@ -22,17 +22,6 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
   * [Mou][mou]
   * [MacVIM][macvim]
  
-3. update bash
-
-        cd
-        mkdir workbench
-        mkdir projects
-        cd projects
-        git clone https://github.com/aims-group/intern.git
-        cd intern/basic-dot
-        cp .bash* ~/
-        cp .vimrc ~/
-
 3. Setup vim
 
         cd
@@ -60,7 +49,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
         source ~/.bash_profile
         wget --help
 
-7. Setup Python
+6. Setup Python
   * [current support versions](http://www.python.org/getit/)
   * [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
  
@@ -122,21 +111,35 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
           /Users/USERNAME/workbench/Python2/bin/virtualenv env
           /Users/USERNAME/workbench/Python3/bin/virtualenv env
 
-6. Setup jekyll
+7. update bash
+
+        cd
+        mkdir workbench
+        mkdir projects
+        cd projects
+        git clone https://github.com/aims-group/intern.git
+        cd intern/basic-dot
+        cp .bash* ~/
+        cp .vimrc ~/
+        vim .bahrc
+
+        change all USERNAMEs
+
+8. Setup jekyll
 
        gem install execjs jekyll
 
-7. Test to see jekyll worked
+9. Test to see jekyll worked
         
         cd ~/projects
         jekyll new test
         rm -rf test
 
-8. Setup Hyde
+10. Setup Hyde
 
         pip2 install hyde BeautifulSoup4
 
-9. If this fails install from source
+11. If this fails install from source
  
         cd ~/workbench
         wget https://pypi.python.org/packages/source/h/hyde/hyde-0.8.8.tar.gz --no-check-certificate
@@ -144,7 +147,7 @@ And add your certificates https://nst-int.llnl.gov/cspca.crt (firefox)
         cd hyde-0.8.8/
         python2 setup.py install --user
 
-10. test to see hyde works
+12. test to see hyde works
 
         cd ~/projects
         mkdir test
