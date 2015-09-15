@@ -17,4 +17,6 @@ Apply and Interview for all the internships | sit around all summer (any work ex
 * What your favorite class / project is and WHY
 * Least favorite class / project is and WHY
 * Favorite / best known programming language ... WHY
-* OO / Web / SQL / algorithms and data structures / Math
+* OO / Web / SQL / algorithms and data structures / Math / [fizzbuzz]
+
+[fizzbuzz]: http://www.c2.com/cgi/wiki?FizzBuzzTest
