@@ -11,7 +11,7 @@ Be prepared / on time | Don't only say I don't know ("I don't know for sure, but
 Review  your 101, 111, 211, 311 notes | Think "I've got this"
 Make a website | Forget CSS
 Be involved (UPE, CSLUG, Secuirty Club, ACM) | Be a introvert
-Apply and Interview for all the internships | sit around all summer (any work experience is better then none)
+Apply and Interview for all the internships | Sit around all summer (any work experience is better then none)
 
 ###Know
 * What your favorite class / project is and WHY
