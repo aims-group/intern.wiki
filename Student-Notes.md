@@ -13,3 +13,8 @@ Make a website | forget css
 Be involved (UPE, CSLUG, Secuirty Club, ACM) | Be involved in gangs / cheating
 Apply and Interview for all the internships | sit around all summer (any work exp is better then none)
 
+###Know
+* What your favorite class / project is
+* Least favorite class / project
+* Favorite / best known programming language
+* OO / Web / SQL / algorithms and data structures / Math
