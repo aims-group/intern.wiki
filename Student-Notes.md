@@ -1,8 +1,8 @@
 Do | Don't
 --- | ---
-Have a resume  | Not know / remember what is on said resume
+Have a resume  | forget what is on said resume
 List relavent classes only | List all your classes
-List relavent projects only | List projects you didn't really contribute too
+List relavent projects only | List projects you didn't contribute too
 List skills and technologies you know | List skills and technologies you DON'T know
 Have self motivation and drive to learn | Don't sit around waiting for us to tell you to work
 Research and know about who your interviewing with | Bullshit
