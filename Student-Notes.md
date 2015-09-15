@@ -8,7 +8,7 @@ Have self motivation & drive | Don't sit around
 Know who you're interviewing with | Bullshit
 Make a GitHub account | Put your homework in public GitHub repos
 Be prepared / on time | Don't only say I don't know ("I don't know for sure, but my best guess is X")
-Review  your 101, 111, 211, 311 notes | Think you got this
+Review  your 101, 111, 211, 311 notes | Think "I've got this"
 Make a website | Forget CSS
 Be involved (UPE, CSLUG, Secuirty Club, ACM) | Be involved in gangs / cheating
 Apply and Interview for all the internships | sit around all summer (any work experience is better then none)
