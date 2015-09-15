@@ -17,6 +17,7 @@ Apply and Interview for all the internships | Sit around all summer (any work ex
 * What your favorite class / project is and WHY
 * Least favorite class / project is and WHY
 * Favorite / best known programming language ... WHY
+* How the command line and vim
 * OO / Web / SQL / algorithms and data structures / Math / [Fizz Buzz][fizzbuzz]
 
 [fizzbuzz]: http://www.c2.com/cgi/wiki?FizzBuzzTest
