@@ -139,8 +139,8 @@ note: use personal / school email
 
 8. Setup jekyll
 
-       cd
-       gem install execjs jekyll --user-install
+        cd
+        gem install execjs jekyll --user-install
 
 9. Test to see jekyll worked
         
