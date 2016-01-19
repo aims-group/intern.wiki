@@ -9,10 +9,6 @@
 * advance python work, rewrite, reengineer, cleanup
 * **PCMDI** site needs updating / conversion asap
 
-####ASKBot
-* askbot-esgf.llnl.gov (aims3)
-* askbot-uvcdat.llnl.gov (aims4)
-
 ####ultra-issue
 * a python / django site that would make adding issues to Github for all the different projects in all the different organizations easier. 
 
