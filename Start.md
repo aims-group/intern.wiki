@@ -82,9 +82,9 @@ note: use personal / school email
  
           cd ~/workbench
 
-          wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz 
-          tar xf Python-2.7.8.tar.xz
-          cd Python-2.7.8
+          wget https://www.python.org/ftp/python/2.7.11/Python-2.7.11.tar.xz 
+          tar xf Python-2.7.11.tar.xz
+          cd Python-2.7.11
           ./configure --prefix=/Users/USERNAME/workbench/Python2
           make && make install    
           cd ../
@@ -109,9 +109,9 @@ note: use personal / school email
  
           cd ~/workbench
 
-          wget http://www.python.org/ftp/python/3.3.3/Python-3.3.3.tgz 
-          tar xf Python-3.3.3.tgz 
-          cd Python-3.3.3
+          wget http://www.python.org/ftp/python/3.3.3/Python-3.5.1.tgz 
+          tar xf Python-3.5.1.tgz 
+          cd Python-3.5.1
           ./configure --prefix=/Users/USERNAME/workbench/Python3
           make && make install
           cd ../
