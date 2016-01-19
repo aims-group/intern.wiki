@@ -4,7 +4,7 @@
 2. [Configure your system](https://github.com/aims-group/intern/wiki/Start)
 3. [Linux Basics](https://github.com/aims-group/intern/wiki/Linux-Basics)
 4. [Web Basics](https://github.com/aims-group/intern/wiki/Web-Basics)
-5. Update the internal aims-group page
+5. Update the internal [aims-group page][yellow]
 6. Update the aims website team [page][aimswebsite]
 5. [First Project](https://github.com/aims-group/intern/wiki/Pages-Project)
 
@@ -30,3 +30,4 @@
 [markdown]: http://github.github.com/github-flavored-markdown/
 [demo]: http://dillinger.io
 [aimswebsite]: http://aims.llnl.gov/team.html
+[yellow]: http://aims-group.llnl.gov
