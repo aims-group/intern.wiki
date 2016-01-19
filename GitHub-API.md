@@ -38,3 +38,5 @@ github.py
 **Step 2**
 
 add a flag to only show repo counts and not the list of there names
+
+The Goal is for me to run a script that will do a `git fetch --all` on all my organizations and clone any repos I don't have locally. [script thus far](https://github.com/webshootertk/utilitybelt/blob/master/git_updater.py)
