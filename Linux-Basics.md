@@ -6,14 +6,14 @@ vim is hard to get use to, here is a good web site for all commands http://www.t
 
 add these to the file
 
-    [i]	         #Press the I button to enter insert mode 
-    set ai	 #auto indent
-    set ts=4	 #set tab to 4 spaces
-    set et	 #save a tab as 4 spaces
-    set showmode #show what mode you are in at the bottom (command, insert...)
-    set number	 #show line numbers
-    [Esc]	 #Press the Esc Key to enter command mode
-    [ZZ]         #Press SHIFT ZZ to save and exit
+    [i]	           # Press the I button to enter insert mode 
+    set ai	   # auto indent
+    set ts=4	   # set tab to 4 spaces
+    set et	   # save a tab as 4 spaces
+    set show mode  # show what mode you are in at the bottom (command, insert...)
+    set number	   # show line numbers
+    [Esc]	   # Press the Esc Key to enter command mode
+    [ZZ]           # Press SHIFT ZZ to save and exit
 
 #### janus
 Janus is a distribution of plug-ins and mappings for Vim, Gvim and MacVim. https://github.com/carlhuda/janus
