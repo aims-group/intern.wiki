@@ -2,11 +2,10 @@
 ####Remember to make updated this wiki with current versions, typos, and updates.
 1. Update the [Authors Page](https://github.com/aims-group/intern/wiki/Authors)
 2. [Configure your system](https://github.com/aims-group/intern/wiki/Start)
-3. [Linux Basics](https://github.com/aims-group/intern/wiki/Linux-Basics)
-4. [Web Basics](https://github.com/aims-group/intern/wiki/Web-Basics)
-5. Update the internal [aims-group page][yellow]
-6. Update the aims website team [page][aimswebsite]
-5. [First Project](https://github.com/aims-group/intern/wiki/Pages-Project)
+3. [Web Basics](https://github.com/aims-group/intern/wiki/Web-Basics)
+4. Update the internal [aims-group page][yellow]
+5. Update the aims website team [page][aimswebsite]
+6. [First Project](https://github.com/aims-group/intern/wiki/Pages-Project)
 
 ---
 
