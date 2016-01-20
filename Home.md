@@ -1,5 +1,5 @@
 #Welcome to the intern wiki!
-####Remember to make updated this wiki with current versions, typos, and updates.
+####Remember to update this wiki with current versions, typos, and changes as you go.
 1. Update the [Authors Page](https://github.com/aims-group/intern/wiki/Authors)
 2. [Configure your system](https://github.com/aims-group/intern/wiki/Start)
 3. [Web Basics](https://github.com/aims-group/intern/wiki/Web-Basics)
