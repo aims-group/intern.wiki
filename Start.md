@@ -78,7 +78,7 @@ note: use personal / school email
 
 7. Setup Python
   * [current support versions](http://www.python.org/getit/)
-  * [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
+  * [Python 2.7.11](http://www.python.org/getit/releases/2.7.11/)
  
           cd ~/workbench
 
@@ -105,7 +105,7 @@ note: use personal / school email
 
           pip2 install vituralenv
 
-  * [Python 3.3.3](http://www.python.org/getit/releases/3.3.3/)
+  * [Python 3.5.1](http://www.python.org/getit/releases/3.5.1/)
  
           cd ~/workbench
 
