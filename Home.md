@@ -11,14 +11,14 @@
 ---
 
 ####Reading
-1. [jekyll]
-2. [hyde]
+1. [git]
+2. [markdown] | [demo]
 3. [bootstrap]
-4. [python]
-5. [django]
-6. [git]
+4. [jekyll]
+5. [python]
+6. [django]
 7. [hub]
-8. [markdown] | [demo]
+8. [hyde]
 
 [jekyll]: http://jekyllrb.com
 [hyde]: http://hyde.github.io
