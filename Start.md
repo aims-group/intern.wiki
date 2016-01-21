@@ -30,6 +30,14 @@ note: use personal / school email
   * [MacVIM][macvim]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
 
+3. Install homebrew
+
+       cd ~/
+       mkdir homebrew
+       curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
+
+        brew install macvim, wget, python2 python3....
+
 3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
         cd
