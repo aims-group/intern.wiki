@@ -36,7 +36,7 @@ note: use personal / school email
        mkdir homebrew
        curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
 
-        brew install macvim, wget, python2 python3....
+        brew install macvim, wget, python, python3....
 
 3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
