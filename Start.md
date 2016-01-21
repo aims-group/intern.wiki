@@ -111,7 +111,7 @@ note: use personal / school email
 
   * now that we have python 2.7 and pip 2.7 we can install python packages
 
-          pip2 install vituralenv
+          pip2 install virtualenv
 
   * [Python 3.5.1](http://www.python.org/getit/releases/3.5.1/)
  
