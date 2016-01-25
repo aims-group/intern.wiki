@@ -29,7 +29,21 @@ note: use personal / school email
   * [Mou][mou]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
 
-3. Install homebrew
+3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
+
+        cd
+        mkdir workbench
+        mkdir projects
+        mkdir homebrew
+        cd projects
+        git clone https://github.com/aims-group/intern.git
+        cd intern/basic-dot
+        cp intern/basic-dot/.bash* .
+        cp intern/basic-dot/.vimrc .
+        cd
+        source .bash_profile
+
+4. Install homebrew
 
        cd ~/
        mkdir homebrew
@@ -38,43 +52,31 @@ note: use personal / school email
         brew search packageX
         brew install packageX
 
-3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
-
-        cd
-        mkdir workbench
-        mkdir projects
-        cd projects
-        git clone https://github.com/aims-group/intern.git
-        cd intern/basic-dot
-        cp .bash* ~/
-        cp .vimrc ~/
-        cd
-        source .bash_profile
-
-  * Now we can use all the alias shortcuts sublime, macvim, mou
-
-4. Setup vim
+5. Setup vim
           
         cd 
         brew install macvim
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
-  * to update vim (janus)
+  * To update vim (janus)
 
           cd ~/.vim
           rake
 
-5. Add this to the end of the .vimrc file `vim .vimrc`
+  * Add this to the end of the .vimrc file `vim .vimrc`
 
-        autocmd VimEnter * NERDTree
-        autocmd VimEnter * wincmd p
-        let NERDTreeShowHidden=1
+          autocmd VimEnter * NERDTree
+          autocmd VimEnter * wincmd p
+          let NERDTreeShowHidden=1
+          colorscheme Vividchalk
 
 6. Setup wget
 
         brew install wget
 
 7. Setup Python
+
+  * Python 2
   
           brew install python pip
           
