@@ -45,12 +45,11 @@ note: use personal / school email
 
 4. Install homebrew
 
-       cd ~/
-       mkdir homebrew
-       curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
-
-        brew search packageX
-        brew install packageX
+         cd ~/
+         mkdir homebrew
+         curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
+         brew search packageX
+         brew install packageX
 
 5. Setup vim
           
