@@ -24,7 +24,7 @@ note: use personal / school email
   * Right click on Firefox, Options, Keep in dock
   * Click Finder in the Dock, your computers name. Right Click and create a new folder 'Applications'
 
-2. Download and install (save .app files to `/Users/USERNAME/Applications`)
+2. Download and install (save .app files to `$HOME/Applications`)
   * [Sublime][sublime]
   * [Mou][mou]
   * [MacVIM][macvim]
@@ -49,8 +49,6 @@ note: use personal / school email
         cp .bash* ~/
         cp .vimrc ~/
         cd
-        vim .bash_aliases && .bashrc  #change all USERNAME to your user name save exit file 
-       
         source .bash_profile
 
   * Now we can use all the alias shortcuts sublime, macvim, mou
@@ -85,58 +83,20 @@ note: use personal / school email
         wget --help
 
 7. Setup Python
-  * [current support versions](http://www.python.org/getit/)
-  * [Python 2.7.11](http://www.python.org/getit/releases/2.7.11/)
- 
-          cd ~/workbench
-
-          wget https://www.python.org/ftp/python/2.7.11/Python-2.7.11.tar.xz 
-          tar xf Python-2.7.11.tar.xz
-          cd Python-2.7.11
-          ./configure --prefix=/Users/USERNAME/workbench/Python2
-          make && make install    
-          cd ../
-    
-          wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz 
-          tar -zxvf setuptools-1.1.4.tar.gz 
-          cd setuptools-1.1.4
-          /Users/USERNAME/workbench/Python2/bin/python2 setup.py install --user
-          cd ../
-    
-          wget http://pypi.python.org/packages/source/p/pip/pip-1.4.1.tar.gz 
-          tar -zxvf pip-1.4.1.tar.gz
-          cd pip-1.4.1
-          /Users/USERNAME/workbench/Python2/bin/python2 setup.py install --user
-          cd ../
-
+  
+          brew install python pip
+          
   * now that we have python 2.7 and pip 2.7 we can install python packages
 
-          pip2 install virtualenv
+          pip install virtualenv
 
-  * [Python 3.5.1](http://www.python.org/getit/releases/3.5.1/)
+  * Python 3
  
           cd ~/workbench
 
-          wget http://www.python.org/ftp/python/3.3.3/Python-3.5.1.tgz 
-          tar xf Python-3.5.1.tgz 
-          cd Python-3.5.1
-          ./configure --prefix=/Users/USERNAME/workbench/Python3
-          make && make install
-          cd ../
-    
-          wget https://pypi.python.org/packages/source/s/setuptools/setuptools-5.3.tar.gz 
-          tar -zxvf setuptools-5.3.tar.gz 
-          cd setuptools-5.3
-          /Users/USERNAME/workbench/Python3/bin/python3 setup.py install --user
-          cd ../
-    
-          wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz 
-          tar -zxvf pip-1.5.6.tar.gz
-          cd pip-1.5.6
-          /Users/username/workbench/Python3/bin/python3 setup.py install --user
-          cd ../
+          pip install python3 pip3
 
-  * now that we have python 3.3 and pip 3.3 we can install python packages
+  * now that we have python 3 and pip 3 we can install python packages
 
           pip3 install virtualenv
 
@@ -158,7 +118,7 @@ note: use personal / school email
 
 10. Setup Hyde
 
-        pip2 install hyde BeautifulSoup4
+        pip install hyde BeautifulSoup4
 
 11. test to see hyde works
 
