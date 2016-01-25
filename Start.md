@@ -36,7 +36,8 @@ note: use personal / school email
        mkdir homebrew
        curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
 
-        brew install macvim, wget, python, python3....
+        brew search packageX
+        brew install packageX
 
 3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
@@ -71,16 +72,7 @@ note: use personal / school email
 
 6. Setup wget
 
-        cd ~/workbench/
-        curl -O http://ftp.gnu.org/gnu/wget/wget-1.16.tar.gz
-        tar -xzf wget-1.16.tar.gz
-        cd wget-1.16
-        ./configure --with-ssl=openssl --prefix=/Users/USERNAME/workbench/wget
-        make && make install  
-        
-        #source and test
-        source ~/.bash_profile
-        wget --help
+        brew install wget
 
 7. Setup Python
   
@@ -91,17 +83,16 @@ note: use personal / school email
           pip install virtualenv
 
   * Python 3
- 
-          cd ~/workbench
 
-          pip install python3 pip3
+          brew install python3 pip3
 
   * now that we have python 3 and pip 3 we can install python packages
 
           pip3 install virtualenv
 
   * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
-
+   
+          # double check your path and that virtualenv2 python --version is 2 and virtualenv3 python --version is 3
           virtualenv2 env  # for Python2
           virtualenv3 env  # for Python3
 
