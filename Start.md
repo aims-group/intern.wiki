@@ -34,7 +34,6 @@ note: use personal / school email
         cd
         mkdir workbench
         mkdir projects
-        mkdir homebrew
         cd projects
         git clone https://github.com/aims-group/intern.git
         cd intern/basic-dot
