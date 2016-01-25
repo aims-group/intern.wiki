@@ -28,6 +28,11 @@ note: use personal / school email
   * [Sublime][sublime]
   * [Mou][mou]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
+  * Move the cert file
+        cd ~/homebrew
+        mkdir cert
+        cd cert
+        mv ~/Downloads/cspca.crt .
 
 3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
@@ -76,16 +81,16 @@ note: use personal / school email
 
   * Python 2
   
-          brew install python pip
+          brew install python
           
   * now that we have python 2.7 and pip 2.7 we can install python packages
 
-          pip install virtualenv
-          mv ~/homebrew/bin/virtualenv virtualenv-2.7
+          pip2 install virtualenv
+          mv ~/homebrew/bin/virtualenv ~/homebrew/bin/virtualenv-2.7
 
   * Python 3
 
-          brew install python3 pip3
+          brew install python3
 
   * now that we have python 3 and pip 3 we can install python packages
 
