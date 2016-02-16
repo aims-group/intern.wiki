@@ -8,6 +8,7 @@
 ### Blog Post to read
 * [A Pragmatic Quick Reference][quick]
 * [Dark Matter Developers][dark]
+* [Programming Sucks][sucks]
 
 ### Videos to watch
 * [Social Networking for Developers - Part 1][part1]
@@ -33,4 +34,5 @@
 [code]: http://code.org
 [pawned]: https://www.youtube.com/watch?v=U4oB28ksiIo
 [steve]: http://steve-yegge.blogspot.com/
+[sucks]: http://www.stilldrinking.org/programming-sucks
 [accirl]: https://www.youtube.com/watch?v=DYu_bGbZiiQ
