@@ -14,4 +14,4 @@ name | title | start | end
 [sterlingbaldwin]: https://github.com/sterlingbaldwin
 [webbslinger11]: https://github.com/webbslinger11
 [James-Crean]: https://github.com/James-Crean
-[Bryce-Sampson]: https://github.com/sampsonbryce
+[sampsonbryce]: https://github.com/sampsonbryce
