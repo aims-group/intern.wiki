@@ -12,6 +12,7 @@
 
 ####Reading
 1. [git]
+2. [git quick sheets][gqs]
 2. [markdown] | [demo]
 3. [bootstrap]
 4. [jekyll]
@@ -31,3 +32,4 @@
 [demo]: http://dillinger.io
 [aimswebsite]: http://aims.llnl.gov/team.html
 [yellow]: http://aims-group.llnl.gov
+[gqs]: https://github.com/arslanbilal/git-cheat-sheet
