@@ -7,6 +7,7 @@ name | title | start | end
 [Dakotah Webb][webbslinger11] | Summer Intern | June 2015 | September 2015
 [James Crean][James-Crean] | co-op Intern | January 2016 | August 2016
 [Bryce Sampson][sampsonbryce] | co-op Intern | January 2016 | August 2016
+[Anna Maule][pawpepe] | Summer Intern | May 2016 | August 2016
 
 [mattben]: https://github.com/mattben
 [bencarlsson]: https://github.com/glacials
@@ -15,3 +16,4 @@ name | title | start | end
 [webbslinger11]: https://github.com/webbslinger11
 [James-Crean]: https://github.com/James-Crean
 [sampsonbryce]: https://github.com/sampsonbryce
+[pawpepe]: https://github.com/pawpepe 
