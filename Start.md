@@ -99,8 +99,8 @@ note: use personal / school email
           pip3 install virtualenv
 
   * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
-   
-          # double check your path and that virtualenv2 python --version is 2 and virtualenv3 python --version is 3
+  * double check your path and that virtualenv2 python --version is 2 and virtualenv3 python --version is 3
+      
           virtualenv2 env2  # for Python2
           virtualenv3 env3  # for Python3
 
