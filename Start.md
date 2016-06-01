@@ -27,6 +27,7 @@ note: use personal / school email
 2. Download and install (save .app files to `$HOME/Applications`)
   * [PyCharm][pycharm]
   * [Sublime][sublime]
+  * [SQLiteBrowser][sqlitebrowser]
   * [Mou][mou]
   * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
   * Move the cert file
@@ -158,6 +159,7 @@ note: use personal / school email
 [installtomcat-ubuntu]: https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get
 [pycharm]: https://www.jetbrains.com/pycharm/specials/pycharm/pycharm.html?&utm_source=bing&utm_medium=cpc&utm_campaign=AMER_en_US-PST%2BMST_PyCharm_Branded&utm_term=PyCharm&utm_content=PyCharm_branded&gclid=CInXgsT_hs0CFQVHNwodnwkKuA&gclsrc=ds&dclid=CM6QlMT_hs0CFdYENwodqqkFEw
 [sublime]: http://c758482.r82.cf2.rackcdn.com/Sublime%20Text%202.0.2.dmg
+[sqlitebrowser]: http://sqlitebrowser.org
 [mou]: http://25.io/mou/download/Mou.zip
 [macvim]: http://download.cnet.com/MacVim/3000-2351_4-75331301.html
 [vimt]: http://vim.wikia.com/wiki/Tutorial
