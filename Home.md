@@ -28,7 +28,7 @@
 [django]: https://www.djangoproject.com
 [git]: http://git-scm.com
 [hub]: https://hub.github.com
-[markdown]: http://github.github.com/github-flavored-markdown/
+[markdown]: https://guides.github.com/features/mastering-markdown/
 [demo]: http://dillinger.io
 [aimswebsite]: http://aims.llnl.gov/team.html
 [yellow]: http://aims-group.llnl.gov
