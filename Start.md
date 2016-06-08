@@ -78,6 +78,11 @@ note: use personal / school email
 6. Setup wget
 
         brew install wget
+        cd ~/workbench
+        mkdir cert
+        cd cert/
+        wget https://nst-int.llnl.gov/cspca.crt
+
 
 7. Setup Python
 
@@ -87,7 +92,7 @@ note: use personal / school email
           
   * now that we have python 2.7 and pip 2.7 we can install python packages
 
-          pip2 install virtualenv
+          pip2 install virtualenv --cert=~/workbench/cert/cspca.crt
           mv ~/homebrew/bin/virtualenv ~/homebrew/bin/virtualenv-2.7
 
   * Python 3
@@ -96,7 +101,7 @@ note: use personal / school email
 
   * now that we have python 3 and pip 3 we can install python packages
 
-          pip3 install virtualenv
+          pip3 install virtualenv --cert=~/workbench/cert/cspca.crt
 
   * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
   * double check your path and that virtualenv2 python --version is 2 and virtualenv3 python --version is 3
@@ -117,7 +122,7 @@ note: use personal / school email
 
 10. Setup Hyde
 
-        pip2 install hyde BeautifulSoup4
+        pip2 install hyde BeautifulSoup4 --cert=~/workbench/cert/cspca.crt
 
 11. test to see hyde works
 
