@@ -13,8 +13,8 @@ Your site should be up online at http://username.github.io Time to convert the s
 2. Use webshooter.py to create a jekyll site
 
         cd ~/projects/webshooter
-        pip3 install -U -r requirements.txt
-        python3 webshooter.py new
+        pip2 install -U -r requirements.txt
+        python2 webshooter.py new
 
         style> jekyll
         longname> My summer website
