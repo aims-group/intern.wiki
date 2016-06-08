@@ -123,7 +123,7 @@ note: use personal / school email
 
 10. Setup Hyde
 
-        pip2 install hyde BeautifulSoup4 --cert=~/workbench/cert/cspca.crt
+        pip2 install hyde BeautifulSoup4
 
 11. test to see hyde works
 
