@@ -102,6 +102,7 @@ note: use personal / school email
   * now that we have python 3 and pip 3 we can install python packages
 
           pip3 install virtualenv --cert=~/workbench/cert/cspca.crt
+          mv ~/homebrew/bin/virtualenv ~/homebrew/bin/virtualenv-3.5
 
   * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
   * double check your path and that virtualenv2 python --version is 2 and virtualenv3 python --version is 3
