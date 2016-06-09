@@ -18,11 +18,13 @@ Your site should be up online at http://username.github.io Time to convert the s
 
         style> jekyll
         longname> My summer website
-        shortname> username
+        shortname> my-site
         template> 1
         pages> Home, about, work, school, community
 
-        mv username ../username-jekyll
+  Let's move our site out of the webshooter directory to keep things clean.
+
+        mv mysite ../mysite-jekyll
 
 3. Use webengine.py to generate the markdown pages for the hyde site
 
@@ -38,9 +40,9 @@ Your site should be up online at http://username.github.io Time to convert the s
 
         cd ~/projects/webengine/completed_files
         chmod 775 *.md
-        cp *.md ../../username-jekyll/
+        cp *.md ../../mysite-jekyll/
 
 6. test jekyll site
 
-        cd ~/projects/username-jekyll
+        cd ~/projects/mysite-jekyll
         jekyll s
