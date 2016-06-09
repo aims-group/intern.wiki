@@ -18,7 +18,7 @@ Your site should be up online at http://username.github.io Time to convert the s
 
         style> jekyll
         longname> My summer website
-        shortname> my-site
+        shortname> mysite
         template> 1
         pages> Home, about, work, school, community
 
