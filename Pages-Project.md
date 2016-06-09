@@ -50,6 +50,8 @@ Your site should be up online at http://username.github.io Time to convert the s
         cd ~/projects/mysite-jekyll
         jekyll s
 7. go to the server address(while it is running) plus the name of any .html of your static website that had a a new markdown created. example:
-        http://127.0.0.1:4000/name.html 
+
+
+        http://127.0.0.1:4000/about.html 
 
 
