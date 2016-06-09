@@ -32,6 +32,9 @@ Your site should be up online at http://username.github.io Time to convert the s
         pip2 install -U -r requirments.txt
         python2 webengine.py http://username.github.io http://username.github.io media/images site jekyll
 
+        p.s.: in case the following error shows up "bs4.FeatureNotFound: Couldn't find a tree builder with the features you requested: html5lib. Do you need to install a parser library?" just go to ~/homebrew and install html5lib " pip2 install html5lib  --cert=~/workbench/cert/cspca.crt"
+
+
 4. edit / review new markdown files 
 
         cd ~/projects/webengine/completed_files
