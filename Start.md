@@ -43,9 +43,8 @@ note: use personal / school email
         mkdir projects
         cd projects
         git clone https://github.com/aims-group/intern.git
-        cd intern/basic-dot
-        cp intern/basic-dot/.bash* .
-        cp intern/basic-dot/.vimrc .
+        cp intern/basic-dot/.bash* ~/
+        cp intern/basic-dot/.vimrc ~/
         cd
         source .bash_profile
 
