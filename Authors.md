@@ -8,6 +8,7 @@ name | title | start | end
 [James Crean][James-Crean] | co-op Intern | January 2016 | August 2016
 [Bryce Sampson][sampsonbryce] | co-op Intern | January 2016 | August 2016
 [Anna Maule][pawpepe] | Summer Intern | May 2016 | August 2016
+[Ed Brown][embrown] | co-op Intern | June 2016 | January 2017
 
 [mattben]: https://github.com/mattben
 [bencarlsson]: https://github.com/glacials
@@ -17,3 +18,4 @@ name | title | start | end
 [James-Crean]: https://github.com/James-Crean
 [sampsonbryce]: https://github.com/sampsonbryce
 [pawpepe]: https://github.com/pawpepe 
+[embrown]: https://github.com/embrown
