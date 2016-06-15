@@ -141,8 +141,8 @@ note: use personal / school email
 ---
 
 ####GitHub setup
-1. create repo dot
-2. create repo username.github.io
+1. create a repo named 'dot'
+2. create a repo named 'username.github.io'
 3. create [ssh key][githubssh] and save to github
 4. clone repos
 
