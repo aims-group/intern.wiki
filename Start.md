@@ -53,7 +53,7 @@ note: use personal / school email
          cd ~/
          mkdir homebrew
          curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
-   **Note: brew usage examples**
+   **Note: brew usage examples**  
       _To search for a package called 'package_name':_  
        brew search package_name  
       _To install a package called 'package_name':_  
