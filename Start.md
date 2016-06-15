@@ -24,7 +24,7 @@ note: use personal / school email
   * Right click on Firefox, Options, Keep in dock
   * Click Finder in the Dock, your computers name. Right Click and create a new folder 'Applications'
 
-2. Download and install (save .app files to `$HOME/Applications`)
+2. Download and install (save .app files to `$HOME/Applications`, then double-click the icons and install the applications)
   * [PyCharm][pycharm]
   * [Sublime][sublime]
   * [SQLiteBrowser][sqlitebrowser]
