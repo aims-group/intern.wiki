@@ -53,12 +53,12 @@ note: use personal / school email
          cd ~/
          mkdir homebrew
          curl -L http://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew
-   <p>**Note: brew usage examples**</br>
+   **Note: brew usage examples**</br>
       _To search for a package called 'package_name':_</br>
       brew search package_name</br>
       _To install a package called 'package_name':_</br>
       brew install package_name</br>
-   </p>
+
 
 5. Setup vim
           
