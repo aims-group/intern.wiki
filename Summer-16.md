@@ -23,3 +23,4 @@ Points for todays meeting
 Reading:
 * https://guides.github.com/introduction/flow/index.html
 * https://travis-ci.com 
+* http://flask.pocoo.org
