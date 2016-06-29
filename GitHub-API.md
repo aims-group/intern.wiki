@@ -39,7 +39,20 @@ example output
 
 add a flag to only show repo counts and not the list of there names
 
-The Goal is for me to run a script that will do a `git fetch --all` on all my organizations and clone any repos I don't have locally. [script thus far](https://github.com/webshootertk/utilitybelt/blob/master/git_updater.py). [a second script](https://github.com/webshootertk/utilitybelt/blob/master/orgs_checker.py).
+The Goal is for me to run a script that will do a `git fetch --all` on all my organizations and clone any repos I don't have locally. 
+
+[script thus far](https://github.com/webshootertk/utilitybelt/blob/master/git_updater.py). 
+
+[a second script](https://github.com/webshootertk/utilitybelt/blob/master/orgs_checker.py).
+
+another possibility is that in the local_settings.py we will need the github `OAUTH_TOKEN` which means we'll be able to do a `git clone git@github:org/repo` which gives me read and write where as `git clone https:github.com/org/repo` only gives me read access.
+
+another example local_settings.py could look like these.
+
+    base_directoy = "/Users/username/projects/"
+    organizations = ['ESGF', 'UV-CDAT', 'aims-group', 'PCMDI', 'cf-convention', 'webshootertk', 'archive-arm', 'acme-oui', 'OpenGeoscience']
+    users = ['USERNAME']
+    OAUTH_TOKEN = 'xyxyxyxyxyxyxyxyxyxyxyxyxyx'
 
 **Step 3**
 
