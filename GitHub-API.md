@@ -11,13 +11,13 @@ Write a python script that reports back the number of repos (and there names) fo
 
 **example**
 
-orgs.txt
+local_settings.py
 
     ESGF
     UV-CDAT
     webshootertk
 
-github.py
+example output
 
     python github.py
     Loading orgs.txt
@@ -40,3 +40,30 @@ github.py
 add a flag to only show repo counts and not the list of there names
 
 The Goal is for me to run a script that will do a `git fetch --all` on all my organizations and clone any repos I don't have locally. [script thus far](https://github.com/webshootertk/utilitybelt/blob/master/git_updater.py). [a second script](https://github.com/webshootertk/utilitybelt/blob/master/orgs_checker.py).
+
+**Step 3**
+
+add `base_path` to the local_settings.py
+
+    base_path = /Users/username/projects
+
+in that directory will be folders with the names of the orgs
+
+    > aims-group
+      > intern
+    > ESGF
+    > UV-CDAT
+    > webshootertk
+    > folder-not-in-file
+
+now running `python github.py` will put the names in the file in a list and loop through the list. the first one is aims-group so it will go in base_path/aims-group and make sure all the repos listed have a folder. if not then it needs to clone it. Once all the repos for the org are then it will go through them all and do a `git fetch --all`.
+
+    for all org in orgs
+      repos = get-repos-for-org
+      for repo in repos
+        if base_path/org/repo exists
+          git fetch -all (in base_path/org/repo)
+        else
+          git clone https://github.com/org/repo (in base_path/org)
+
+now I can easily make sure I have a full back up of all our repos!
