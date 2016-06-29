@@ -1,6 +1,6 @@
 Starting documentation https://developer.github.com/v3/
 
-Write a python script that reports back the number of repos (and there names) for each organization stored in a flat file. Do each of the following in a function so we can add features as we go.
+Write a python script that reports back the number of repos (and there names) for each organization stored in a settings file. Do each of the following in a function so we can add features as we go.
 
 **Step one**
 
