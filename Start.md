@@ -23,20 +23,19 @@ note: use personal / school email
   * Press `Apple` & `spacebar` type in Firefox and press enter
   * Right click on Firefox, Options, Keep in dock
   * Click Finder in the Dock, your computers name. Right Click and create a new folder 'Applications'
+  * Check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
 
-2. Download and install (save .app files to `$HOME/Applications`, then double-click the icons and install the applications)
+3. Admin privileges 
+  * put in a request at [ears.llnl.gov](http://ears.llnl.gov)
+  * will need to wait a day or two to finish
+
+4. Download and install
   * [PyCharm][pycharm]
   * [Sublime][sublime]
   * [SQLiteBrowser][sqlitebrowser]
   * [Mou][mou]
-  * check your certificates for FIREFOX are installed https://nst-int.llnl.gov/cspca.crt (check all the boxes)
-  * Move the cert file
-        cd ~/homebrew
-        mkdir cert
-        cd cert
-        mv ~/Downloads/cspca.crt .
 
-3. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
+5. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
         cd
         mkdir workbench
@@ -48,7 +47,7 @@ note: use personal / school email
         cd
         source .bash_profile
 
-4. Install homebrew
+6. Install homebrew
 
          cd ~/
          mkdir homebrew
@@ -61,7 +60,7 @@ note: use personal / school email
             brew install package_name  
 
 
-5. Setup vim
+7. Setup vim
           
         cd 
         brew install macvim
@@ -79,7 +78,7 @@ note: use personal / school email
           let NERDTreeShowHidden=1
           colorscheme Vividchalk
 
-6. Setup wget
+8. Setup wget
 
         brew install wget
         cd ~/workbench
@@ -88,54 +87,21 @@ note: use personal / school email
         wget https://nst-int.llnl.gov/cspca.crt
 
 
-7. Setup Python
+9. Setup Python
 
-  * Python 2
-  
-          brew install python
-          
-  * now that we have python 2.7 and pip 2.7 we can install python packages
-
-          pip2 install virtualenv --cert=~/workbench/cert/cspca.crt
-          mv ~/homebrew/bin/virtualenv ~/homebrew/bin/virtualenv-2.7
-
-  * Python 3
-
-          brew install python3
-
-  * now that we have python 3 and pip 3 we can install python packages
-
-          pip3 install virtualenv --cert=~/workbench/cert/cspca.crt
-          mv ~/homebrew/bin/virtualenv ~/homebrew/bin/virtualenv-3.5
-
+          pip install virtualenv --cert=~/workbench/cert/cspca.crt
+ 
   * Virtual ENV - [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
-  * double check your path and that virtualenv2 python --version is 2 and virtualenv3 python --version is 3
-      
-          virtualenv2 env2  # for Python2
-          virtualenv3 env3  # for Python3
-
-8. Setup jekyll
+ 
+10. Setup jekyll
 
         cd
         gem install execjs jekyll --user-install
 
-9. Test to see jekyll worked
+11. Test to see jekyll worked
         
         cd ~/projects
         jekyll new test
-        rm -rf test
-
-10. Setup Hyde
-
-        pip2 install hyde BeautifulSoup4
-
-11. test to see hyde works
-
-        cd ~/projects
-        mkdir test
-        cd test
-        hyde create
-        cd ../
         rm -rf test
 
 ---
