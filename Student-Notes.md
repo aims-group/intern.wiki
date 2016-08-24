@@ -1,3 +1,5 @@
+### Finding a job / interviews
+
 Do | Don't
 --- | ---
 Have a resume  | Forget what is on said resume
@@ -13,7 +15,8 @@ Make a website | Forget CSS
 Be involved (UPE, CSLUG, Secuirty Club, ACM, ...) | Be a introvert
 Apply and Interview for ALL the internships | Sit around all summer (any work experience is better then none)
 
-###Know
+### Know
+
 * What your favorite class / project is and WHY
 * Least favorite class / project is and WHY
 * Favorite / best known programming language ... WHY
@@ -21,3 +24,7 @@ Apply and Interview for ALL the internships | Sit around all summer (any work ex
 * OO / Web / SQL / algorithms and data structures / Math / [Fizz Buzz][fizzbuzz]
 
 [fizzbuzz]: http://www.c2.com/cgi/wiki?FizzBuzzTest
+
+### Want a prize?
+
+* [Recruiting Paradox](https://github.com/aims-group/recruiting_paradox)
