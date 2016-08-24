@@ -28,3 +28,9 @@ Apply and Interview for ALL the internships | Sit around all summer (any work ex
 ### Want a prize?
 
 * [Recruiting Paradox](https://github.com/aims-group/recruiting_paradox)
+
+---
+
+short link
+
+https://goo.gl/3SzP1D
