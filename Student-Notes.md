@@ -10,6 +10,7 @@
 * [Sam Fries ](https://github.com/chaosphere2112)
 
 ---
+
 ### Finding a job / interviews
 
 Do | Don't
@@ -26,6 +27,8 @@ Review  your 101, 111, 211, 311 notes | Think "I've got this"
 Make a website | Forget CSS
 Be involved (UPE, CSLUG, Secuirty Club, ACM, ...) | Be a introvert
 Apply and Interview for ALL the internships | Sit around all summer (any work experience is better then none)
+
+---
 
 ### Know
 
