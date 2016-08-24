@@ -1,3 +1,15 @@
+### Talk Recap Links
+
+* [Lawrence Livermore National Laboratory](https://www.llnl.gov)
+* [Recap of todays Info](https://goo.gl/3SzP1D) {this.page}
+* [Programming Challenge](https://goo.gl/tBfRsW) {this.recuriting_paradox}
+* [LLNL Full Time Application](http://careers-ext.llnl.gov)
+* [LLNL Intern Application](http://students.llnl.gov)
+* [Matthew Harris](https://github.com/mattben)
+* [Sterling Baldwin](https://github.com/sterlingbaldwin)
+* [Sam Fries ](https://github.com/chaosphere2112)
+
+---
 ### Finding a job / interviews
 
 Do | Don't
@@ -31,19 +43,6 @@ Apply and Interview for ALL the internships | Sit around all summer (any work ex
 
 ---
 
-### Talk Recap Links
-
-* [Lawrence Livermore National Laboratory](https://www.llnl.gov)
-* [Recap of todays Info](https://goo.gl/3SzP1D) {this.page}
-* [Programming Challenge](https://goo.gl/tBfRsW) {this.recuriting_paradox}
-* [LLNL Full Time Application](http://careers-ext.llnl.gov)
-* [LLNL Intern Application](http://students.llnl.gov)
-* [Matthew Harris](https://github.com/mattben)
-* [Sterling Baldwin](https://github.com/sterlingbaldwin)
-* [Sam Fries ](https://github.com/chaosphere2112)
-
----
-
-short link
+this.page short link
 
 https://goo.gl/3SzP1D
