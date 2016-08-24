@@ -6,8 +6,8 @@ List relevant projects only | List projects you didn't contribute too
 List skills & technologies you know | List skills & technologies you DON'T know
 Have self motivation & drive | Don't sit around 
 Know who you're interviewing with | Bullshit
-Make a GitHub account | Put your homework in public GitHub repos
-Be prepared / on time | Don't only say I don't know ("I don't know for sure, but my best guess is X")
+Make a GitHub account | Put your homework in private GitHub repos
+Be prepared / on time | Only say "I don't know." ("I don't know for sure, but I think ...")
 Review  your 101, 111, 211, 311 notes | Think "I've got this"
 Make a website | Forget CSS
 Be involved (UPE, CSLUG, Secuirty Club, ACM, ...) | Be a introvert
