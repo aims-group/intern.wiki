@@ -17,7 +17,7 @@
 * [A Conference Call in Real Life][accirl]
 * [A lightning talk by Gary Bernhardt from CodeMash 2012][wat]
 * [pawned][pawned]
-* [Embarrassing Intel Video](https://www.youtube.com/watch?v=XIUEc6uepNk)
+* [Embarrassing Intel Video][eINTEL]
 
 ### Tutorias
 [code.org][code]
@@ -37,3 +37,4 @@
 [steve]: http://steve-yegge.blogspot.com/
 [sucks]: http://www.stilldrinking.org/programming-sucks
 [accirl]: https://www.youtube.com/watch?v=DYu_bGbZiiQ
+[eINTEL]: https://www.youtube.com/watch?v=XIUEc6uepNk
