@@ -17,6 +17,7 @@
 * [A Conference Call in Real Life][accirl]
 * [A lightning talk by Gary Bernhardt from CodeMash 2012][wat]
 * [pawned][pawned]
+* [Embarrassing Intel Video](https://www.youtube.com/watch?v=XIUEc6uepNk)
 
 ### Tutorias
 [code.org][code]
