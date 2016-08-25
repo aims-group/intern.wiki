@@ -27,7 +27,7 @@ note: use personal / school email
 
 3. Admin privileges 
   * put in a request at [ears.llnl.gov](http://ears.llnl.gov)
-  * will need to wait a day or two to finish
+  * **Continue once you have admin**
 
 4. Download and install
   * [PyCharm][pycharm]
