@@ -3,10 +3,7 @@
 
 1. Update the [Authors Page](https://github.com/aims-group/intern/wiki/Authors)
 2. [Configure your system](https://github.com/aims-group/intern/wiki/Start)
-3. [Web Basics](https://github.com/aims-group/intern/wiki/Web-Basics)
-4. Update the internal [aims-group page][yellow]
-5. Update the aims website team [page][aimswebsite]
-6. [First Project](https://github.com/aims-group/intern/wiki/Pages-Project)
+3. [Pages Project](https://github.com/aims-group/intern/wiki/Pages-Project)
 
 ---
 
