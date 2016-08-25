@@ -1,9 +1,10 @@
 ### Creating your personal website.
 
-* [HTML Tutorial](http://www.w3schools.com/html/default.asp)
-* [Markdown Tutorial](https://guides.github.com/features/mastering-markdown/)
-* [CSS Tutorial](http://www.w3schools.com/css/default.asp)
-* [JS Tutorial](http://www.w3schools.com/js/default.asp)
+* [Jekyll](http://jekyllrb.com/)
+* [Markdown](https://guides.github.com/features/mastering-markdown/)
+* [HTML Tutorial](http://www.w3schools.com/html/default.asp/)
+* [CSS Tutorial](http://www.w3schools.com/css/default.asp/)
+* [JS Tutorial](http://www.w3schools.com/js/default.asp/)
 
 ### My first website
 
@@ -34,7 +35,6 @@ The goal is to then create a basic website about yourself. You won't have to bui
         git clone https://github.com/webshootertk/webshooter.git
         git clone https://github.com/webshootertk/webengine.git
   
-
 2. Use webshooter.py to create a jekyll site
 
         cd ~/projects/webshooter
@@ -54,4 +54,3 @@ The goal is to then create a basic website about yourself. You won't have to bui
         jekyll s
 
 5. go to the server address `http://127.0.0.1:4000`
-
