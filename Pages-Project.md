@@ -1,11 +1,3 @@
-### Creating your personal website.
-
-* [Jekyll](http://jekyllrb.com/)
-* [Markdown](https://guides.github.com/features/mastering-markdown/)
-* [HTML Tutorial](http://www.w3schools.com/html/default.asp/)
-* [CSS Tutorial](http://www.w3schools.com/css/default.asp/)
-* [JS Tutorial](http://www.w3schools.com/js/default.asp/)
-
 ### My first website
 
 The goal is to then create a basic website about yourself. You won't have to build the site from scratch, I have developed a script that generates and populates a jekyll site for you. This website should have the following pages.
@@ -54,3 +46,12 @@ The goal is to then create a basic website about yourself. You won't have to bui
         jekyll s
 
 5. go to the server address `http://127.0.0.1:4000`
+
+### Helpful links
+
+* [Jekyll](http://jekyllrb.com/)
+* [Markdown](https://guides.github.com/features/mastering-markdown/)
+* [HTML Tutorial](http://www.w3schools.com/html/default.asp/)
+* [CSS Tutorial](http://www.w3schools.com/css/default.asp/)
+* [JS Tutorial](http://www.w3schools.com/js/default.asp/)
+
