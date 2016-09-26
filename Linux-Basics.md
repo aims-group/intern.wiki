@@ -2,7 +2,7 @@
 #### basic
 vim is hard to get use to, here is a good web site for all commands http://www.tuxfiles.org/linuxhelp/vimcheat.html Just like .bashrc there is a .vimrc
 
-    user$ vim .vimdc
+    user$ vim .vimrc
 
 add these to the file
 
