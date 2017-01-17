@@ -47,6 +47,27 @@ The goal is to then create a basic website about yourself. You won't have to bui
 
 5. go to the server address `http://127.0.0.1:4000`
 
+### Publishing 
+
+1. on github.com create the repo USERNAME.github.io
+2. move your site
+
+        mv ~/projects/mysite-jekll ~/projects/USERNAME.github.io
+
+3. update git remote
+
+        cd ~/projects/USERNAME.github.io
+        git remote add origin git@github.com:USERNAME/USERNAME.github.io.git
+        
+4. remove any blank, example, and unused pages from the directory
+5. push commit and push
+
+        git add -A
+        git commit -am "adding site to repo"
+        git push origin master
+
+6. check site http://USERNAME.github.io
+
 ### Helpful links
 
 * [Jekyll](http://jekyllrb.com/)
@@ -54,4 +75,3 @@ The goal is to then create a basic website about yourself. You won't have to bui
 * [HTML Tutorial](http://www.w3schools.com/html/default.asp/)
 * [CSS Tutorial](http://www.w3schools.com/css/default.asp/)
 * [JS Tutorial](http://www.w3schools.com/js/default.asp/)
-
