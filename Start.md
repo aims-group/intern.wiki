@@ -34,6 +34,7 @@ note: use personal / school email
   * [Sublime][sublime]
   * [SQLiteBrowser][sqlitebrowser]
   * [Mou][mou]
+  * [MacVim][macvim]
 
 5. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
