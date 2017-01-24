@@ -137,5 +137,5 @@ note: use personal / school email
 [sublime]: http://c758482.r82.cf2.rackcdn.com/Sublime%20Text%202.0.2.dmg
 [sqlitebrowser]: http://sqlitebrowser.org
 [mou]: http://25.io/mou/download/Mou.zip
-[macvim]: http://download.cnet.com/MacVim/3000-2351_4-75331301.html
+[macvim]: http://macvim-dev.github.io/macvim/
 [vimt]: http://vim.wikia.com/wiki/Tutorial
