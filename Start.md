@@ -33,7 +33,6 @@ note: use personal / school email
   * [PyCharm][pycharm]
   * [Sublime][sublime]
   * [SQLiteBrowser][sqlitebrowser]
-  * [Mou][mou]
   * [MacVim][macvim]
 
 5. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
@@ -133,9 +132,8 @@ note: use personal / school email
 [githubssh]: https://help.github.com/articles/generating-ssh-keys
 [realjava-ubuntu]: http://news.softpedia.com/news/How-to-Install-Oracle-Java-in-Ubuntu-309861.shtml
 [installtomcat-ubuntu]: https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get
-[pycharm]: https://www.jetbrains.com/pycharm/specials/pycharm/pycharm.html?&utm_source=bing&utm_medium=cpc&utm_campaign=AMER_en_US-PST%2BMST_PyCharm_Branded&utm_term=PyCharm&utm_content=PyCharm_branded&gclid=CInXgsT_hs0CFQVHNwodnwkKuA&gclsrc=ds&dclid=CM6QlMT_hs0CFdYENwodqqkFEw
-[sublime]: http://c758482.r82.cf2.rackcdn.com/Sublime%20Text%202.0.2.dmg
+[pycharm]: https://www.jetbrains.com/pycharm/specials/pycharm/pycharm.html
+[sublime]: https://www.sublimetext.com
 [sqlitebrowser]: http://sqlitebrowser.org
-[mou]: http://25.io/mou/download/Mou.zip
 [macvim]: http://macvim-dev.github.io/macvim/
 [vimt]: http://vim.wikia.com/wiki/Tutorial
