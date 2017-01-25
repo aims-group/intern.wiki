@@ -1,9 +1,11 @@
 * [AIMS](http://aims.llnl.gov)
   * [webshooter](http://webshootertk.github.io)
 * [PCMDI](https://pcmdi.llnl.gov/home/)
+  * [Old Site](http://www-pcmdi.llnl.gov)
   * [CF Conventions](http://cfconventions.org)
   * [CMOR](http://cmor.llnl.gov)
   * [Publication Tracker](https://cmip-publications.llnl.gov)
+  * [Climate](http://climate.llnl.gov)
 * [ESGF](http://esgf.llnl.gov)
   * [DREAM](http://dream.llnl.gov)
   * [ICNWG](http://icnwg.llnl.gov)
@@ -15,4 +17,3 @@
   * [AskBot](http://uvcdat.askbot.com)
 * [ACME](http://climatemodeling.science.energy.gov/acme)
   * [Dashboard](http://acme-oui.github.io)
-
