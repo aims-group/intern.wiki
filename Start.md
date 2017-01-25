@@ -31,9 +31,12 @@ note: use personal / school email
 
 4. Download and install
   * [PyCharm][pycharm]
+  * [Code][code]
+  * [Atom][atom]
   * [Sublime][sublime]
-  * [SQLiteBrowser][sqlitebrowser]
   * [MacVim][macvim]
+  * [SQLiteBrowser][sqlitebrowser]
+
 
 5. Update bash: Click on Terminal in the Dock [vim tutorial][vimt]
 
@@ -136,4 +139,6 @@ note: use personal / school email
 [sublime]: https://www.sublimetext.com
 [sqlitebrowser]: http://sqlitebrowser.org
 [macvim]: http://macvim-dev.github.io/macvim/
+[atom]: https://atom.io
+[code]: http://code.visualstudio.com
 [vimt]: http://vim.wikia.com/wiki/Tutorial
