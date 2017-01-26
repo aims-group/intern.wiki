@@ -1,9 +1,11 @@
-### Welcome to the intern wiki!
-#### Getting Started
+## Welcome to the intern wiki!
+### Getting Started
 1. [Configure your system](https://github.com/aims-group/intern/wiki/Start)
 2. [Documenting your internship](https://github.com/aims-group/intern/wiki/vimwiki)
 2. Update the [Authors Page](https://github.com/aims-group/intern/wiki/Authors)
 3. [Pages Project](https://github.com/aims-group/intern/wiki/Pages-Project)  
+
+---
 
 ### Helpful links
 #### Web Development
