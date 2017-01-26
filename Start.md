@@ -43,6 +43,7 @@ note: use personal / school email
         cd
         mkdir workbench
         mkdir projects
+        mkdir vimwiki
         cd projects
         git clone https://github.com/aims-group/intern.git
         cp intern/basic-dot/.bash* ~/
@@ -67,7 +68,6 @@ note: use personal / school email
 7. Setup vim
           
         cd 
-        brew install macvim
         curl -k -Lo- https://bit.ly/janus-bootstrap | bash
 
   * To update vim (janus)
