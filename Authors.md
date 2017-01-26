@@ -3,7 +3,7 @@ name | title | Mentor | start | end
 [Matthew Harris][mattben] | Mentor | | May 2012 | 
 [Ben Carlsson][bencarlsson] | Summer Intern | [Matthew][mattben] | May 2013 | Aug 2013
 [Brandon Pitts][bjpitts] | Summer Intern | [Matthew][mattben] | Jun 2014 | Sep 2014 |
-[Sam Fries][sfries] | Mentor | | September 2014 |
+[Sam Fries][sfries] | Mentor | | Sep 2014 |
 [Sterling Baldwin][sterlingbaldwin] | co-op Intern | [Matthew][mattben] | Jan 2015 | Aug 2015
 [Dakotah Webb][webbslinger11] | Summer Intern | [Matthew][mattben] | Jun 2015 | Sep 2015
 [James Crean][James-Crean] | co-op Intern | [Matthew][mattben] | Jan 2016 | Aug 2016
