@@ -4,4 +4,13 @@
 2. Update the [Authors Page](https://github.com/aims-group/intern/wiki/Authors)
 3. [Pages Project](https://github.com/aims-group/intern/wiki/Pages-Project)
 
-**Remember to update this wiki with current versions, typo corrections, and changes as you go.**    
+**Remember to update this wiki with current versions, typo corrections, and changes as needed**    
+
+### Helpful links
+
+* [Jekyll](http://jekyllrb.com/)
+* [Markdown](https://guides.github.com/features/mastering-markdown/)
+* [Markdown Sandbox](https://stackedit.io/editor)
+* [HTML Tutorial](http://www.w3schools.com/html/default.asp/)
+* [CSS Tutorial](http://www.w3schools.com/css/default.asp/)
+* [JS Tutorial](http://www.w3schools.com/js/default.asp/)
