@@ -46,8 +46,9 @@
 
 4. Commit changes
 
-       cd ~/vimwiki
-       git status
-       git add index 126
-       git commit -am "this.DAYOFWEEK"
-       git push
+           cd ~/vimwiki
+           git status
+           git add index 126
+           git commit -am "this.DAYOFWEEK"
+           git push
+  
