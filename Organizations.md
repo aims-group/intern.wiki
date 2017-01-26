@@ -1,5 +1,5 @@
 ### Main
-* [aims-group](https://github.com/aims-group)
+* [AIMS](https://github.com/aims-group)
 * [ESGF](https://github.com/ESGF)
 * [UV-CDAT](https://github.com/UV-CDAT)
 * [PCMDI](https://github.com/PCMDI)
