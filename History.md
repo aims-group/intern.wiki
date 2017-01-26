@@ -11,8 +11,8 @@ name | title | Mentor | start | end
 [Anna Maule][pawpepe] | Summer Intern | [Matthew][mattben] | May 2016 | Aug 2016
 [Ed Brown][embrown] | co-op Intern | [Matthew][mattben] | Jun 2016 | Jan 2017
 [Sterling Baldwin][sterlingbaldwin] | Mentor |  | Jun 2016 | 
-[Sandi Samuel][sandisamuel] | co-op Intern | [Matthew][mattben] | Jan 2017 | Aug 2017
-[Kendra Kuivenhoven][sandisamuel] | co-op Intern | [Sterling][sterlingbaldwin] | Jan 2017 | Aug 2017
+[Sandi Samuel][sandisamuel] | co-op Intern | [Matthew][mattben] | Jan 2017 |
+[Kendra Kuivenhoven][sandisamuel] | co-op Intern | [Sterling][sterlingbaldwin] | Jan 2017 |
 
 [mattben]: https://github.com/mattben
 [bencarlsson]: https://github.com/glacials
