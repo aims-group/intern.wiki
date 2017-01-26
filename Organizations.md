@@ -1,3 +1,4 @@
+### Main
 * [aims-group](https://github.com/aims-group)
 * [ESGF](https://github.com/ESGF)
 * [UV-CDAT](https://github.com/UV-CDAT)
@@ -7,6 +8,7 @@
 * [Webshooter](https://github.com/webshootertk)
 * [ACME OUI](https://github.com/ACME-OUI)
 
+### Secondary
 * [Earth System CoG](https://github.com/EarthSystemCoG)
 * [Globus Online](https://github.com/globusonline)
 * [Kitware](https://github.com/Kitware)
