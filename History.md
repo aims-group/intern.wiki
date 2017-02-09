@@ -12,7 +12,7 @@ name | title | Mentor | start | end
 [Ed Brown][embrown] | co-op Intern | [Matthew][mattben] | Jun 2016 | Jan 2017
 [Sterling Baldwin][sterlingbaldwin] | Mentor |  | Jun 2016 | 
 [Sandi Samuel][sandisamuel] | co-op Intern | [Matthew][mattben] | Jan 2017 |
-[Kendra Kuivenhoven][sandisamuel] | co-op Intern | [Sterling][sterlingbaldwin] | Jan 2017 |
+[Kendra Kuivenhoven][kkuivenhoven] | co-op Intern | [Sterling][sterlingbaldwin] | Jan 2017 |
 
 [mattben]: https://github.com/mattben
 [bencarlsson]: https://github.com/glacials
