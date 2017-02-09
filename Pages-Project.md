@@ -77,3 +77,18 @@ The goal is to then create a basic website about yourself. You won't have to bui
 * [CSS Tutorial](http://www.w3schools.com/css/default.asp)
 * [JS Tutorial](http://www.w3schools.com/js/default.asp)
 * [Complete Sandbox](https://jsfiddle.net)
+
+### Examples
+
+* http://mattben.info
+* http://glacials.github.io
+* http://bjpitts.github.io
+* http://www.sambfries.me
+* http://sterlingbaldwin.github.io
+* http://webbslinger11.github.io
+* http://james-crean.github.io
+* http://sampsonbryce.github.io
+* http://pawpepe.github.io
+* https://embrown.github.io
+* https://sandisamuel.github.io
+
