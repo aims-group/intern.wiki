@@ -62,8 +62,14 @@ note: use personal / school email
 
        * To install a package called 'package_name': 
             
-            brew install package_name  
+            brew install package_name
+            brew install bash-completion fortune hub cowsay git
 
+       * To update brew and upgrade packages
+
+            brew update
+            brew upgrade
+            brew cleanup
 
 7. Setup vim
           
@@ -108,9 +114,11 @@ note: use personal / school email
         jekyll new test
         rm -rf test
 
+12. Install [Anaconda][conda]
+
 ---
 
-####GitHub setup
+#### GitHub setup
 1. create a repo named 'dot'
 2. create [ssh key][githubssh] and save to github
 3. clone repos
@@ -142,3 +150,4 @@ note: use personal / school email
 [atom]: https://atom.io
 [code]: http://code.visualstudio.com
 [vimt]: http://vim.wikia.com/wiki/Tutorial
+[conda]: https://www.continuum.io/downloads
