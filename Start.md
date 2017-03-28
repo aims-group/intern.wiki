@@ -1,6 +1,6 @@
 ---
 
-####Basic Accounts
+#### Basic Accounts
 note: use personal / school email
 
 1. create a [github] account
