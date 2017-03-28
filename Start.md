@@ -10,7 +10,7 @@ note: use personal / school email
 
 ---
 
-####Mac setup
+#### Mac setup
 1. Download and install these from MacPatch / Software Catalog
   * Adobe Reader, Adobe Flash Player, Firefox ESR, xPh3, XQuartz, Stretch Break, Java 1.7, Xcode, Command Line Tools, Cisco Jabber Client
 
