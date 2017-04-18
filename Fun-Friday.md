@@ -10,7 +10,7 @@
 * [Dark Matter Developers][dark]
 * [Programming Sucks][sucks]
 
-### Videos to watch
+### Vids
 * [Social Networking for Developers - Part 1][part1]
 * [Social Networking for Developers - Part 2][part2]
 * [The website is down][twsid]
@@ -20,19 +20,20 @@
 * [pawned][pawned]
 * [Embarrassing Intel Video][eINTEL]
 
-### Tutorias
-[code.org][code]
-
----
-
-## Pop Culture References
-
 ### Songs
 * [Code Monkey][cm]
 * [UpTime Funk][song1]
 * [SUSE, Yes Please][song2]
 * [Can't Stop the SUSE][song3]
 * [Sand Storm][song4] 
+
+### Tutorias
+[code.org][code]
+
+---
+
+## Pop Culture References 
+For your own time.
 
 ### Movies
 * [Office Space][movie1]
